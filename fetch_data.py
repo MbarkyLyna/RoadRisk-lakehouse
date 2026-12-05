@@ -20,6 +20,11 @@ DATASETS = {
     "population_history": "65b1a75854fb88f787f72944",
 }
 FORMATS = {"csv", "pdf", "zip", "xlsx", "xls"}
+# Broken links seen on 2026-12-05 (HTTP 404). They are recorded in the manifest, not fatal.
+KNOWN_BROKEN = {
+    ("accidents", "Base de données agrégée des accidents corporels de la circulation sur 6 années de 2006 à 2011"),
+    ("population_history", "POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx"),
+}
 MAX_BYTES = 95 * 1024 * 1024  # GitHub rejects files of 100 MB or more
 
 
@@ -47,7 +52,7 @@ def digest(path, algorithm):
 def main(out_dir):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    entries, failures = [], []
+    entries, failures, known = [], [], []
     for name, dataset_id in DATASETS.items():
         meta_path = out / f"{name}.dataset.json"
         try:
@@ -97,12 +102,15 @@ def main(out_dir):
                 print(f"ok  {name}  {resource.get('title')}  {size} bytes", flush=True)
             except Exception as error:
                 raw.unlink(missing_ok=True)
-                failures.append(f"{name}/{resource.get('title')}: {error}")
-    manifest = {"files": entries, "failures": failures}
+                broken = (name, resource.get("title")) in KNOWN_BROKEN and "404" in str(error)
+                (known if broken else failures).append(f"{name}/{resource.get('title')}: {error}")
+    manifest = {"files": entries, "failures": failures, "known_broken": known}
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"{len(entries)} files downloaded, {len(failures)} failures")
+    print(f"{len(entries)} files downloaded, {len(failures)} failures, {len(known)} known broken")
     for failure in failures:
         print("FAIL", failure)
+    for item in known:
+        print("KNOWN BROKEN", item)
     return 1 if failures or not entries else 0
 
 
