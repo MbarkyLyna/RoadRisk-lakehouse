@@ -63,6 +63,8 @@ def main(out_dir):
             continue
         for resource in meta["resources"]:
             fmt = (resource.get("format") or "").lower()
+            if not fmt and resource["url"].endswith("_CSV_FR"):  # INSEE API zips declare no format
+                fmt = "zip"
             if fmt not in FORMATS:
                 continue
             url = resource["url"]
