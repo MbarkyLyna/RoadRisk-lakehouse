@@ -1,0 +1,48 @@
+name: data-drop
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [fetch_data.py, .github/workflows/data-drop.yml]
+permissions:
+  contents: write
+jobs:
+  drop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Download source data
+        run: python fetch_data.py drop/data
+      - name: Resolve Delta Lake jars
+        run: |
+          pip install delta-spark==4.4.1
+          python - <<'PY'
+          from delta import configure_spark_with_delta_pip
+          from pyspark.sql import SparkSession
+          builder = (SparkSession.builder.master("local[1]")
+              .config("spark.jars.ivy", "/tmp/ivy")
+              .config("spark.sql.extensions", "io.delta.sql.DeltaSparkSessionExtension")
+              .config("spark.sql.catalog.spark_catalog", "org.apache.spark.sql.delta.catalog.DeltaCatalog"))
+          spark = configure_spark_with_delta_pip(builder).getOrCreate()
+          spark.range(1).write.format("delta").save("/tmp/delta_smoke")
+          spark.stop()
+          PY
+          mkdir -p drop/jars && cp /tmp/ivy/jars/*.jar drop/jars/
+          pip freeze > drop/jars/pip-freeze.txt
+      - name: Publish to the data-drop branch
+        run: |
+          cd drop
+          git init -q -b data-drop
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add .
+          git commit -q -m "Source data and jars"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-drop
