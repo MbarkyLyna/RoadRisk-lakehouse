@@ -28,6 +28,8 @@ KNOWN_BROKEN = {
     ),
     ("population_history", "POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx"),
 }
+# Second copy of the INSEE population file; the host did not resolve on 2026-12-05.
+DEAD_HOST = "api-diffusion-catalogue-donnees-externe.insee.fr"
 MAX_BYTES = 95 * 1024 * 1024  # GitHub rejects files of 100 MB or more
 
 
@@ -110,6 +112,7 @@ def main(out_dir):
             except Exception as error:
                 raw.unlink(missing_ok=True)
                 broken = (name, resource.get("title")) in KNOWN_BROKEN and "404" in str(error)
+                broken = broken or (DEAD_HOST in resource["url"] and "not known" in str(error))
                 (known if broken else failures).append(f"{name}/{resource.get('title')}: {error}")
     manifest = {"files": entries, "failures": failures, "known_broken": known}
     (out / "manifest.json").write_text(
