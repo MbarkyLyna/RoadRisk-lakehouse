@@ -30,12 +30,12 @@ Command: a profiling pass with Python's `csv` module over every landed file, 202
 |---|---|
 | COG 2025 and 2026 vintages | Downloaded |
 | Population municipale des communes, sheet columns `p13_pop`-`p23_pop` | Downloaded: covers 2013-2023 only. One duplicate link on that dataset returns 404 |
-| INSEE reference populations 2023 | Requested by the updated workflow; not inspected |
+| INSEE reference populations 2023 | Downloaded: long format (`GEO`, `GEO_OBJECT`, `POPREF_MEASURE`, `TIME_PERIOD`, `OBS_VALUE`), year 2023 |
 | Population for 2005-2012 and 2024-2025 | No source held, so rates cannot be computed for those years yet |
 
-## Known broken link
+## Known broken links
 
-The aggregated 2006-2011 accident file returns 404. It is outside the 84 annual core files.
+The aggregated 2006-2011 accident file and one copy of the population history workbook return 404; the second copy of the reference population file points to a host that does not resolve. All three are recorded in the manifest. The final download run on 2026-12-05 reported 140 files, 0 failures, 3 known broken.
 
 The published checksum of `vehicules-immatricules-baac-2022.csv` does not match the downloaded
 bytes. That file is not a core table and is not loaded.
