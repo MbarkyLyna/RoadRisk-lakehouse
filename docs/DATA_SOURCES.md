@@ -1,21 +1,41 @@
 # Data sources
 
-## Verified on 2026-12-05 from web pages (not from the files)
+## Retrieval
 
-| Source | Finding |
+Files were downloaded by the `data-drop` GitHub Actions workflow on 2026-12-05 (dataset
+`53698f4ca3a729239d2036df`) and checked against the SHA-256 recorded at download time.
+The build workspace itself cannot reach data.gouv.fr. Licence reported by the API: `fr-lo` / `lov2`
+(Licence Ouverte).
+
+## Observed in the files (2005-2025, 84 core files)
+
+Command: a profiling pass with Python's `csv` module over every landed file, 2026-12-05.
+
+| Property | Observation |
 |---|---|
-| Accident database (dataset 53698f4ca3a729239d2036df) | Title covers 2005-2025; page updated 2026-12-01; Licence Ouverte |
-| INSEE reference populations | Licence Ouverte 2.0 |
-| INSEE official geographic code | 2026 vintage listed; Licence Ouverte |
-| ONISR field description (2024-10 PDF, covers 2005-2023; stored copy of 2026-12-04) | Four files joined on Num_Acc; hospitalised-injured indicator not comparable from 2018 onward; safety equipment fields changed in 2019; users who fled added in 2021; overseas coverage varies by year |
+| Delimiter | `,` for 2005-2018 except `caracteristiques` 2009 (tab); `;` from 2019 |
+| Encoding | `caracteristiques` 2005-2008 and 2010-2018 are Latin-1; the other core files decode as UTF-8 |
+| File names | `caract`, `caracteristiques` and the misspelling `carcteristiques` (2021, 2022) |
+| Accident key | `Num_Acc`, renamed `Accident_Id` in `caracteristiques` 2022 |
+| `caracteristiques` | Column order differs before and after 2019; `gps` exists only in the older layout |
+| `lieux` | One row per accident up to 2022; several rows per accident in 2023-2025, although the field description read earlier says one |
+| `lieux` columns | `env1` in the older layout, `vma` from 2019 |
+| `usagers` columns | `secu` up to 2018, `secu1`-`secu3` from 2019; `id_vehicule` from 2019; `id_usager` from 2021 |
+| `vehicules` columns | `id_vehicule` and `motor` from 2019 |
+| Exact duplicate rows | `usagers` only, in years up to 2020. Without `id_usager` these may be distinct people with identical attributes, so they must not be removed blindly |
 
-## Not yet verified
+## Reference data
 
-Separators, encodings, real column headers per year, date and coordinate formats, commune code padding, field changes in 2024 and 2025, resource checksums, API field names, required attribution text, and the content of the historical population dataset (65b1a75854fb88f787f72944).
+| Source | State |
+|---|---|
+| COG 2025 and 2026 vintages | Downloaded |
+| Population municipale des communes, sheet columns `p13_pop`-`p23_pop` | Downloaded: covers 2013-2023 only. One duplicate link on that dataset returns 404 |
+| INSEE reference populations 2023 | Requested by the updated workflow; not inspected |
+| Population for 2005-2012 and 2024-2025 | No source held, so rates cannot be computed for those years yet |
 
-## Links
+## Known broken link
 
-- https://www.data.gouv.fr/datasets/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025
-- https://www.data.gouv.fr/datasets/populations-de-reference
-- https://www.data.gouv.fr/datasets/code-officiel-geographique-cog
-- https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2024-10/Description%20des%20bases%20de%20donn%C3%A9es%20annuelles.pdf
+The aggregated 2006-2011 accident file returns 404. It is outside the 84 annual core files.
+
+The published checksum of `vehicules-immatricules-baac-2022.csv` does not match the downloaded
+bytes. That file is not a core table and is not loaded.

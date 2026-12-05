@@ -1,8 +1,8 @@
 # Plan
 
-Status on 2026-12-05: milestone 1 is partly done. No source data has been downloaded.
+Status on 2026-12-05: milestones 1 and 2 are built; population coverage is still incomplete.
 
-Blocker: this build workspace gets HTTP 403 for data.gouv.fr and Maven Central, has no running Docker daemon and has no OpenTofu.
+Data reaches the build workspace through the `data-drop` branch. Docker and OpenTofu are unavailable there.
 
 | # | Milestone | Exit evidence |
 |---|---|---|

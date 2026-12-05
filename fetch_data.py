@@ -9,7 +9,7 @@ import shutil
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 API = os.environ.get("DATAGOUV_API", "https://www.data.gouv.fr/api/1/datasets")
@@ -22,7 +22,10 @@ DATASETS = {
 FORMATS = {"csv", "pdf", "zip", "xlsx", "xls"}
 # Broken links seen on 2026-12-05 (HTTP 404). They are recorded in the manifest, not fatal.
 KNOWN_BROKEN = {
-    ("accidents", "Base de données agrégée des accidents corporels de la circulation sur 6 années de 2006 à 2011"),
+    (
+        "accidents",
+        "Base de données agrégée des accidents corporels de la circulation sur 6 années de 2006 à 2011",
+    ),
     ("population_history", "POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx"),
 }
 MAX_BYTES = 95 * 1024 * 1024  # GitHub rejects files of 100 MB or more
@@ -86,28 +89,32 @@ def main(out_dir):
                 raw.unlink()
                 if packed.stat().st_size > MAX_BYTES:
                     raise RuntimeError(f"{packed.name} is too large for GitHub")
-                entries.append({
-                    "dataset": name,
-                    "resource_id": resource["id"],
-                    "title": resource.get("title"),
-                    "url": url,
-                    "format": fmt,
-                    "last_modified": resource.get("last_modified"),
-                    "published_checksum": published or None,
-                    "published_checksum_matches": matches,
-                    "sha256": sha256,
-                    "bytes": size,
-                    "downloaded_at": datetime.now(timezone.utc).isoformat(),
-                    "stored_as": packed.relative_to(out).as_posix(),
-                    "licence": meta.get("license"),
-                })
+                entries.append(
+                    {
+                        "dataset": name,
+                        "resource_id": resource["id"],
+                        "title": resource.get("title"),
+                        "url": url,
+                        "format": fmt,
+                        "last_modified": resource.get("last_modified"),
+                        "published_checksum": published or None,
+                        "published_checksum_matches": matches,
+                        "sha256": sha256,
+                        "bytes": size,
+                        "downloaded_at": datetime.now(UTC).isoformat(),
+                        "stored_as": packed.relative_to(out).as_posix(),
+                        "licence": meta.get("license"),
+                    }
+                )
                 print(f"ok  {name}  {resource.get('title')}  {size} bytes", flush=True)
             except Exception as error:
                 raw.unlink(missing_ok=True)
                 broken = (name, resource.get("title")) in KNOWN_BROKEN and "404" in str(error)
                 (known if broken else failures).append(f"{name}/{resource.get('title')}: {error}")
     manifest = {"files": entries, "failures": failures, "known_broken": known}
-    (out / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+    (out / "manifest.json").write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     print(f"{len(entries)} files downloaded, {len(failures)} failures, {len(known)} known broken")
     for failure in failures:
         print("FAIL", failure)
