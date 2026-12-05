@@ -1,0 +1,2416 @@
+{
+  "files": [
+    {
+      "dataset": "accidents",
+      "resource_id": "9827fd15-eebc-461e-a4af-b48594ce3c6b",
+      "title": "vehicules-immatricule-baac-2025.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261201-155531/2025.csv",
+      "format": "csv",
+      "last_modified": "2026-12-01T15:55:33.173000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "2938d902f665587b23c82c4ddadbf9a6988c33d2"
+      },
+      "published_checksum_matches": true,
+      "sha256": "78d8731da12898cd27c6552669153e110f1684f1a0a0aec668b2d7aa2ca20ec0",
+      "bytes": 5434794,
+      "downloaded_at": "2026-12-05T20:07:27.612801+00:00",
+      "stored_as": "accidents/9827fd15-eebc-461e-a4af-b48594ce3c6b__2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "58ba05bf-661d-4c59-b504-3d77336ccb8f",
+      "title": "Vehicules_2025.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261201-160555/vehicules-2025.csv",
+      "format": "csv",
+      "last_modified": "2026-12-01T16:05:56.319000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "6d1a93542e0db98b28c7d68a79b83c9088c5da22"
+      },
+      "published_checksum_matches": true,
+      "sha256": "aaad8138be57bd9c54631ac775f5af41b233941ccc87eaee69dc2a2f55162c19",
+      "bytes": 6450935,
+      "downloaded_at": "2026-12-05T20:07:31.656847+00:00",
+      "stored_as": "accidents/58ba05bf-661d-4c59-b504-3d77336ccb8f__vehicules-2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "513b5a4a-20cc-4ee2-a0c8-5e5a82ad69a4",
+      "title": "Usagers_2025.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141441/usagers-2025.csv",
+      "format": "csv",
+      "last_modified": "2026-10-30T14:14:45.495000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "43c17f096ae1ea50c9f8378d5dff7365c651b900"
+      },
+      "published_checksum_matches": true,
+      "sha256": "91dc51b6dc5b0fd99b70776f2b77b627bd41a896584720923fcbe198d526e121",
+      "bytes": 13967977,
+      "downloaded_at": "2026-12-05T20:07:37.771763+00:00",
+      "stored_as": "accidents/513b5a4a-20cc-4ee2-a0c8-5e5a82ad69a4__usagers-2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "29db11b7-dad2-480f-943d-725ffdeb9a27",
+      "title": "Lieux_2025.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141502/lieux-2025.csv",
+      "format": "csv",
+      "last_modified": "2026-10-30T14:15:03.696000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "fce632f45e3271a5dec248eeabcdc04c8ef7f449"
+      },
+      "published_checksum_matches": true,
+      "sha256": "808f50ea1f2b6f877d9c4b500552855cb3f1e0da24bc83d1a7241187bf851fce",
+      "bytes": 7260013,
+      "downloaded_at": "2026-12-05T20:07:41.419807+00:00",
+      "stored_as": "accidents/29db11b7-dad2-480f-943d-725ffdeb9a27__lieux-2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "e5a1c21d-17cb-4ee0-b85f-8e34aba4d309",
+      "title": "Caract_2025.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141517/caract-2025.csv",
+      "format": "csv",
+      "last_modified": "2026-10-30T14:15:19.728000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0e55b17bab4305d2de9dd76d5a7791f7ebfd9db4"
+      },
+      "published_checksum_matches": true,
+      "sha256": "2e2451b411ba40d05ff1cd455b63619b54f7356b7e8b543af97a004b7f3dcdf7",
+      "bytes": 6622493,
+      "downloaded_at": "2026-12-05T20:07:45.902974+00:00",
+      "stored_as": "accidents/e5a1c21d-17cb-4ee0-b85f-8e34aba4d309__caract-2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "d0574a19-9005-4fff-92db-050b5fb2c72c",
+      "title": "vehicules-immatricule-baac-2024.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251107-100210/2024.csv",
+      "format": "csv",
+      "last_modified": "2025-11-07T10:02:12.392000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "3a486ec60066072fb92e79df6734525079212666d47d6a9b98e48fdf22559a56",
+      "bytes": 5395784,
+      "downloaded_at": "2026-12-05T20:07:49.118636+00:00",
+      "stored_as": "accidents/d0574a19-9005-4fff-92db-050b5fb2c72c__2024.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "baf4e65e-fe7b-4095-a3a6-d907df102a5e",
+      "title": "vehicules-immatricules-baac-2023.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-142813/2023.csv",
+      "format": "csv",
+      "last_modified": "2025-10-21T14:28:14.139000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "8e12f93f3f7c89ebd865eaca9c2d92194a317785118ad30d4239e8d3ba8d4cef",
+      "bytes": 5501294,
+      "downloaded_at": "2026-12-05T20:07:51.544931+00:00",
+      "stored_as": "accidents/baf4e65e-fe7b-4095-a3a6-d907df102a5e__2023.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "83f0fb0e-e0ef-47fe-93dd-9aaee851674a",
+      "title": "Caract_2024.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115900/caract-2024.csv",
+      "format": "csv",
+      "last_modified": "2025-10-21T11:59:01.081000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "45a69360aeb566f9065e079c5e9840fb1068e71cd4e6fcc34cb9fdcaff04b391",
+      "bytes": 6538156,
+      "downloaded_at": "2026-12-05T20:07:55.518607+00:00",
+      "stored_as": "accidents/83f0fb0e-e0ef-47fe-93dd-9aaee851674a__caract-2024.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "228b3cda-fdfb-4677-bd54-ab2107028d2d",
+      "title": "Lieux_2024.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115812/lieux-2024.csv",
+      "format": "csv",
+      "last_modified": "2025-10-21T11:58:13.699000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "a500a44b4efdb18f80de31c2ebde48c682b050667b7b1348671caeec736c8f09",
+      "bytes": 7070795,
+      "downloaded_at": "2026-12-05T20:07:59.715829+00:00",
+      "stored_as": "accidents/228b3cda-fdfb-4677-bd54-ab2107028d2d__lieux-2024.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "fd30513c-6b11-4a56-b6dc-5ac87728794b",
+      "title": "Vehicules_2024.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251107-100240/vehicules-2024.csv",
+      "format": "csv",
+      "last_modified": "2025-12-29T09:29:20.308000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "40261a1d5ac034aa6e8193a97a2f89cae31ef3492b7f3b264122d6e868daff8d",
+      "bytes": 6369908,
+      "downloaded_at": "2026-12-05T20:08:04.022460+00:00",
+      "stored_as": "accidents/fd30513c-6b11-4a56-b6dc-5ac87728794b__vehicules-2024.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "f57b1f58-386d-4048-8f78-2ebe435df868",
+      "title": "Usagers_2024.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115506/usagers-2024.csv",
+      "format": "csv",
+      "last_modified": "2025-10-21T11:56:56.552000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "4e05cea88d5aa04a16092335310d4a5591e11802a94aaeeff75c6697dfaab5a0",
+      "bytes": 13843733,
+      "downloaded_at": "2026-12-05T20:08:10.007212+00:00",
+      "stored_as": "accidents/f57b1f58-386d-4048-8f78-2ebe435df868__usagers-2024.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "5a858f9e-a229-4063-b96e-686b44d7739b",
+      "title": "vehicules-immatricules-baac-2022.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-142722/2022.csv",
+      "format": "csv",
+      "last_modified": "2025-10-21T14:27:23.791000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "f9ba3bd598a7522f11ead3c575a1f91defac310e"
+      },
+      "published_checksum_matches": false,
+      "sha256": "f87278396f666786a80f2f7471a2ade00996e57dc1ca0ee9c7b8ad09b74d23af",
+      "bytes": 5230584,
+      "downloaded_at": "2026-12-05T20:08:12.929932+00:00",
+      "stored_as": "accidents/5a858f9e-a229-4063-b96e-686b44d7739b__2022.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "68848e2a-28dd-4efc-9d5f-d512f7dbe66f",
+      "title": "usagers-2023.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241023-153328/usagers-2023.csv",
+      "format": "csv",
+      "last_modified": "2024-10-23T15:33:39.692000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b79b03cf79b11405562cd6af54b4cb65713fbaac"
+      },
+      "published_checksum_matches": true,
+      "sha256": "d309a59f0baff86cf3f082db9711e61690d23ea82ec8ebafcad7ab4c5e6b59b9",
+      "bytes": 13938227,
+      "downloaded_at": "2026-12-05T20:08:21.268809+00:00",
+      "stored_as": "accidents/68848e2a-28dd-4efc-9d5f-d512f7dbe66f__usagers-2023.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "146a42f5-19f0-4b3e-a887-5cd8fbef057b",
+      "title": "vehicules-2023.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241023-153253/vehicules-2023.csv",
+      "format": "csv",
+      "last_modified": "2024-10-23T15:33:01.820000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "5c037e9f747ebc0ac2b2abe13644eee772dc27a2"
+      },
+      "published_checksum_matches": true,
+      "sha256": "24be234ca2e0625f9596a8aa6c8b14d168d862687af9c6ef4dd3618f3d9ddf0a",
+      "bytes": 6431828,
+      "downloaded_at": "2026-12-05T20:08:25.565051+00:00",
+      "stored_as": "accidents/146a42f5-19f0-4b3e-a887-5cd8fbef057b__vehicules-2023.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "8bef19bf-a5e4-46b3-b5f9-a145da4686bc",
+      "title": "lieux-2023.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241023-153219/lieux-2023.csv",
+      "format": "csv",
+      "last_modified": "2024-10-23T15:32:29.599000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0ddcad1d5a1de09bb765bd410c0ff9d52d3a7e73"
+      },
+      "published_checksum_matches": true,
+      "sha256": "80dda3688cc0b49b160a241982c87d8afdc2ebb2fc8306fffd2e4483d2315909",
+      "bytes": 7176266,
+      "downloaded_at": "2026-12-05T20:08:30.060890+00:00",
+      "stored_as": "accidents/8bef19bf-a5e4-46b3-b5f9-a145da4686bc__lieux-2023.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "104dbb32-704f-4e99-a71e-43563cb604f2",
+      "title": "caract-2023.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241028-103125/caract-2023.csv",
+      "format": "csv",
+      "last_modified": "2024-10-28T10:31:45.190000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "953aeb0118cb6ed55d4f8e6ea831ed09e14f4ecb"
+      },
+      "published_checksum_matches": true,
+      "sha256": "e6cb8685b7e144e56365bed7c542bd90a95c3512431b9ba0e62a01cfd4a87ac0",
+      "bytes": 6591826,
+      "downloaded_at": "2026-12-05T20:08:34.127143+00:00",
+      "stored_as": "accidents/104dbb32-704f-4e99-a71e-43563cb604f2__caract-2023.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "62c20524-d442-46f5-bfd8-982c59763ec8",
+      "title": "usagers-2022.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-094229/usagers-2022.csv",
+      "format": "csv",
+      "last_modified": "2025-03-26T17:02:58.944000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "df4761c5df6837b109ce80d73014a78800871b9e"
+      },
+      "published_checksum_matches": true,
+      "sha256": "f3c5fd2875c275807a624a3569d4e779abaeea29787975a1f3379399447be112",
+      "bytes": 13013255,
+      "downloaded_at": "2026-12-05T20:08:40.006407+00:00",
+      "stored_as": "accidents/62c20524-d442-46f5-bfd8-982c59763ec8__usagers-2022.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "c9742921-4427-41e5-81bc-f13af8bc31a0",
+      "title": "vehicules-2022.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-094147/vehicules-2022.csv",
+      "format": "csv",
+      "last_modified": "2023-10-05T09:41:54.634000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9eebc6381965ba230926e8d2681862b5ddd8c23b"
+      },
+      "published_checksum_matches": true,
+      "sha256": "ee2fe2a6e8b07d7095967f88eb11069382b48b07e3e1271dc655007e3cb9f61b",
+      "bytes": 6021965,
+      "downloaded_at": "2026-12-05T20:08:44.704506+00:00",
+      "stored_as": "accidents/c9742921-4427-41e5-81bc-f13af8bc31a0__vehicules-2022.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "a6ef711a-1f03-44cb-921a-0ce8ec975995",
+      "title": "lieux-2022.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-094112/lieux-2022.csv",
+      "format": "csv",
+      "last_modified": "2023-10-05T09:41:20.327000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "7e2dcda426636df97fc4c28e16d9b3df0602028f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "8f7a37d8c4dcad78a7aeb03569f57103f057900df4185d019fcc2e2e477fef76",
+      "bytes": 5617313,
+      "downloaded_at": "2026-12-05T20:08:48.040660+00:00",
+      "stored_as": "accidents/a6ef711a-1f03-44cb-921a-0ce8ec975995__lieux-2022.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "5fc299c0-4598-4c29-b74c-6a67b0cc27e7",
+      "title": "carcteristiques-2022.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-093927/carcteristiques-2022.csv",
+      "format": "csv",
+      "last_modified": "2023-10-05T09:39:41.721000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "494fd2adbc676a35b565583f284f32ee55baeeae"
+      },
+      "published_checksum_matches": true,
+      "sha256": "0b6e3b67192729b117697fd598a271b859fd5a48898bf10987eb047a0fb7ee1e",
+      "bytes": 6884406,
+      "downloaded_at": "2026-12-05T20:08:59.129470+00:00",
+      "stored_as": "accidents/5fc299c0-4598-4c29-b74c-6a67b0cc27e7__carcteristiques-2022.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "8ef4c2a3-91a0-4d98-ae3a-989bde87b62a",
+      "title": "description-des-bases-de-donnees-annuelles.pdf",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-133723/description-des-bases-de-donnees-annuelles.pdf",
+      "format": "pdf",
+      "last_modified": "2026-10-30T13:37:41.184000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "d169d68fe3c709d931db6449811236b17c2d209e"
+      },
+      "published_checksum_matches": true,
+      "sha256": "35865bb84092d08a0e95a4e1aecc7357a8a489bc21a9249e3616f49b2a8460e0",
+      "bytes": 455084,
+      "downloaded_at": "2026-12-05T20:09:00.436700+00:00",
+      "stored_as": "accidents/8ef4c2a3-91a0-4d98-ae3a-989bde87b62a__description-des-bases-de-donnees-annuelles.pdf.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "ba5a1956-7e82-41b7-a602-89d7dd484d7a",
+      "title": "usagers-2021.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2022/20231009-140337/usagers-2021.csv",
+      "format": "csv",
+      "last_modified": "2023-10-09T14:03:43.114000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9c538d2c236432e16b0658e533f171ef25518444"
+      },
+      "published_checksum_matches": true,
+      "sha256": "b5f2d7c269cdfda657a1516c90680a237e3a5f62d200c698c6d1e0415490563a",
+      "bytes": 13028412,
+      "downloaded_at": "2026-12-05T20:09:06.188792+00:00",
+      "stored_as": "accidents/ba5a1956-7e82-41b7-a602-89d7dd484d7a__usagers-2021.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "0bb5953a-25d8-46f8-8c25-b5c2f5ba905e",
+      "title": "vehicules-2021.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113925/vehicules-2021.csv",
+      "format": "csv",
+      "last_modified": "2022-10-24T11:39:53.069000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "8ed362bc16cd45c7d5ec41ccc5b002b1d3780822"
+      },
+      "published_checksum_matches": true,
+      "sha256": "fc688b1b2e6e2e526475ca897f9e800d54fed07733425b7181d280915c9372e9",
+      "bytes": 6202316,
+      "downloaded_at": "2026-12-05T20:09:12.734597+00:00",
+      "stored_as": "accidents/0bb5953a-25d8-46f8-8c25-b5c2f5ba905e__vehicules-2021.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "8a4935aa-38cd-43af-bf10-0209d6d17434",
+      "title": "lieux-2021.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113901/lieux-2021.csv",
+      "format": "csv",
+      "last_modified": "2022-10-24T11:39:15.375000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "d9274db6f788afd8e78ee366be22a3134dbc591c"
+      },
+      "published_checksum_matches": true,
+      "sha256": "b0afe542e300e5fce28275302a3aca7b9f7c0d97fee3de59d346148c7885fd05",
+      "bytes": 5771984,
+      "downloaded_at": "2026-12-05T20:09:16.002967+00:00",
+      "stored_as": "accidents/8a4935aa-38cd-43af-bf10-0209d6d17434__lieux-2021.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "85cfdc0c-23e4-4674-9bcd-79a970d7269b",
+      "title": "carcteristiques-2021.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113743/carcteristiques-2021.csv",
+      "format": "csv",
+      "last_modified": "2022-10-24T11:38:45.420000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e0a7eec845e634e314c1f5d656842c1bdba748db"
+      },
+      "published_checksum_matches": true,
+      "sha256": "2af1ce3b896ccce9645836eba43a01b4430edaaa984cd1d5a5f099dc8df95b40",
+      "bytes": 7045926,
+      "downloaded_at": "2026-12-05T20:09:19.926306+00:00",
+      "stored_as": "accidents/85cfdc0c-23e4-4674-9bcd-79a970d7269b__carcteristiques-2021.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "49d6533c-a789-49bc-967e-f7f3d74dda93",
+      "title": "description-de-la-liste-des-vehicules-immatricules-impliques-dans-les-accidents-corporels.pdf",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-142031/description-de-la-liste-des-vehicules-immatricules-impliques-dans-les-accidents-corporels.pdf",
+      "format": "pdf",
+      "last_modified": "2026-10-30T14:20:32.694000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "ab6e39671b98b21ae9800717eca83e13368bee9d"
+      },
+      "published_checksum_matches": true,
+      "sha256": "0c70e52ee7564bdc7aec6a7ac71837d8ea8da2591d0a91ee2dc4adc4fcf33a8f",
+      "bytes": 198093,
+      "downloaded_at": "2026-12-05T20:09:23.989265+00:00",
+      "stored_as": "accidents/49d6533c-a789-49bc-967e-f7f3d74dda93__description-de-la-liste-des-vehicules-immatricules-impliques-dans-les-accidents-corporels.pdf.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "c4c7f24a-425f-48fe-b589-5e59f6658ef0",
+      "title": "vehicules-immatricules-baac-2021.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20221130-142202/2021.csv",
+      "format": "csv",
+      "last_modified": "2022-11-30T14:22:28.095000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "6bda9b805757b2b3ee5fd1ad9c3d99a661800509"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9c4a307128ca234b137baca766cce355318dd96a2a03ccea6dfb0b0bc50aa821",
+      "bytes": 7211817,
+      "downloaded_at": "2026-12-05T20:09:26.353368+00:00",
+      "stored_as": "accidents/c4c7f24a-425f-48fe-b589-5e59f6658ef0__2021.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "eddac81d-e6bc-4d02-a864-7b4ab29ed8db",
+      "title": "vehicules-immatricules-baac-2020.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-172945/2020.csv",
+      "format": "csv",
+      "last_modified": "2022-11-30T14:18:32.989000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "68a6730376969e09fca3e5ff784f8f85db90cfb2"
+      },
+      "published_checksum_matches": true,
+      "sha256": "8d6cff27a5cd6e32e77e39d7df821278d6f6378f01e4e275b7f8b53de03475cd",
+      "bytes": 6366720,
+      "downloaded_at": "2026-12-05T20:09:28.844043+00:00",
+      "stored_as": "accidents/eddac81d-e6bc-4d02-a864-7b4ab29ed8db__2020.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "4e729f76-c04b-4388-be67-4762f5c05b55",
+      "title": "vehicules-immatricules-baac-2019.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173044/2019.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:30:53.170000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e5649b6b29c8fc3a66232e551affb6c97b75d549"
+      },
+      "published_checksum_matches": true,
+      "sha256": "606724099339cfcf82dff538b6ec39a9e0b97d09e35c2db463e88c763fedcfcc",
+      "bytes": 8065541,
+      "downloaded_at": "2026-12-05T20:09:32.230173+00:00",
+      "stored_as": "accidents/4e729f76-c04b-4388-be67-4762f5c05b55__2019.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "5ec2789d-585a-4a4a-9efd-c47f6f085b64",
+      "title": "vehicules-immatricules-baac-2018.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173109/2018.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:31:18.235000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "7aa10de3e630819a8a8f6b8b5e411bd7695adb25"
+      },
+      "published_checksum_matches": true,
+      "sha256": "1286433e697e0875ee24abb214496b4c94bc8d47859bb7ccc3063cb32f6ec3db",
+      "bytes": 7682470,
+      "downloaded_at": "2026-12-05T20:09:35.152498+00:00",
+      "stored_as": "accidents/5ec2789d-585a-4a4a-9efd-c47f6f085b64__2018.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "77b51b6f-29a9-4e1c-9af1-d237bba1669d",
+      "title": "vehicules-immatricules-baac-2017.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173132/2017.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:31:40.373000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "530f743b00b96f0eb13c0bacdf35a5271a4ec221"
+      },
+      "published_checksum_matches": true,
+      "sha256": "00b969a2b4745ce8ecd94163bb8daf5d7f12b5dcf29479e722b2bfe522c8ff61",
+      "bytes": 8131673,
+      "downloaded_at": "2026-12-05T20:09:37.637502+00:00",
+      "stored_as": "accidents/77b51b6f-29a9-4e1c-9af1-d237bba1669d__2017.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "3db6be71-3a13-4d27-a73b-df4f79e36d5e",
+      "title": "vehicules-immatricules-baac-2016.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173155/2016.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:32:01.525000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "4550b6ce5a54e545fcf76b50c9323c96e1270495"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9eca807321fcd6514a44eb1e21dfc2de2d3908a7a8d13ca1429ce1af4eb6a95d",
+      "bytes": 7905992,
+      "downloaded_at": "2026-12-05T20:09:40.640253+00:00",
+      "stored_as": "accidents/3db6be71-3a13-4d27-a73b-df4f79e36d5e__2016.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "582c756a-b6d9-4d57-aef6-52e867eaceb9",
+      "title": "vehicules-immatricules-baac-2015.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173219/2015.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:32:25.215000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "31b79bd02a6624982093e09f74c6a5ba6eed658b"
+      },
+      "published_checksum_matches": true,
+      "sha256": "04d5253aa362c3c9af1018fd6885ff294d4523e6b79de3eb71d46dabe3839c57",
+      "bytes": 7747432,
+      "downloaded_at": "2026-12-05T20:09:47.952349+00:00",
+      "stored_as": "accidents/582c756a-b6d9-4d57-aef6-52e867eaceb9__2015.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "b3cde8f6-179e-4224-bbf0-b325e218d06a",
+      "title": "vehicules-immatricules-baac-2014.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173238/2014.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:32:45.133000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "655dffcba0a83787d9985b41c687077fc49b54e6"
+      },
+      "published_checksum_matches": true,
+      "sha256": "c29e3c7ee8147e35f96716f612a81ee4afb0959e97c9a95ea00f72ea840416d6",
+      "bytes": 7876901,
+      "downloaded_at": "2026-12-05T20:09:50.469117+00:00",
+      "stored_as": "accidents/b3cde8f6-179e-4224-bbf0-b325e218d06a__2014.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "f080122f-60ce-4e6f-a653-aedfc12b5ec8",
+      "title": "vehicules-immatricules-baac-2013.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173259/2013.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:33:05.449000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "a041eac354d9499a1c50bbf3877cd664fdcde4c2"
+      },
+      "published_checksum_matches": true,
+      "sha256": "75fa42e9099461f6ec255c8c11f6d26d9019dde5ce91c46dcd55deb50158f2da",
+      "bytes": 7766182,
+      "downloaded_at": "2026-12-05T20:09:52.933709+00:00",
+      "stored_as": "accidents/f080122f-60ce-4e6f-a653-aedfc12b5ec8__2013.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "2e173b32-739b-444b-ac79-a2f90442aa6d",
+      "title": "vehicules-immatricules-baac-2012.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173324/2012.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:33:37.568000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "6701ae395cb084ee34b16094150f08333c68d07a"
+      },
+      "published_checksum_matches": true,
+      "sha256": "edd24b0ba18d4be716b3965ae4a76dcfdb7fbb2a671a022a25cbaf56a72f9a01",
+      "bytes": 8592598,
+      "downloaded_at": "2026-12-05T20:09:55.528466+00:00",
+      "stored_as": "accidents/2e173b32-739b-444b-ac79-a2f90442aa6d__2012.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "21940bb7-bfa7-492b-b1c4-40973672d8f3",
+      "title": "vehicules-immatricules-baac-2011.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173355/2011.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:34:01.555000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b894f33f3824f0096504e71fdd68c454d3e94a40"
+      },
+      "published_checksum_matches": true,
+      "sha256": "b2272a5921f96d1530b0ab8c212a24ba15300b7706ccc1ca7a50771c2fe0f77a",
+      "bytes": 9224640,
+      "downloaded_at": "2026-12-05T20:09:58.422547+00:00",
+      "stored_as": "accidents/21940bb7-bfa7-492b-b1c4-40973672d8f3__2011.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "a050f3ab-5d2a-4ea4-8687-090c03b7cb09",
+      "title": "vehicules-immatricules-baac-2010.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20211126-173418/2010.csv",
+      "format": "csv",
+      "last_modified": "2021-11-26T17:34:36.568000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "49e5b4bd1fe55b2de546c9982f255c2a7ac27f51"
+      },
+      "published_checksum_matches": true,
+      "sha256": "cb1340443ffa907c6f2a72fb0fa70aef42417d17080a4dc18f65c89604ffce27",
+      "bytes": 9505797,
+      "downloaded_at": "2026-12-05T20:10:01.015754+00:00",
+      "stored_as": "accidents/a050f3ab-5d2a-4ea4-8687-090c03b7cb09__2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "2a2169b9-909a-4c4c-9b0c-65dcbcba820f",
+      "title": "vehicules-immatricules-baac-2009.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20221130-141900/2009.csv",
+      "format": "csv",
+      "last_modified": "2022-11-30T14:21:44.848000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "26cf70ab617ffdc04b22efb8334b335c943c0885"
+      },
+      "published_checksum_matches": true,
+      "sha256": "ae2088a1ed6baaadbc1ea2969aa941b61f4e81b9053e79e77d9d8dcd57c9f470",
+      "bytes": 10077036,
+      "downloaded_at": "2026-12-05T20:10:05.813514+00:00",
+      "stored_as": "accidents/2a2169b9-909a-4c4c-9b0c-65dcbcba820f__2009.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "21e46f4e-fa29-40bb-9ec8-905e41e041aa",
+      "title": "description-des-bases-de-donnees-onisr-annees-2005-a-2020.pdf",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111116/description-des-bases-de-donnees-onisr-annees-2005-a-2020.pdf",
+      "format": "pdf",
+      "last_modified": "2025-03-11T13:55:17.756000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e42a96a51b41cecb16084f9cf3a763c8071df107"
+      },
+      "published_checksum_matches": true,
+      "sha256": "bf31dbbb2a65890717b9231c67edb5d520196ef7c5402d8823cff143b7f85e99",
+      "bytes": 86850,
+      "downloaded_at": "2026-12-05T20:10:06.802563+00:00",
+      "stored_as": "accidents/21e46f4e-fa29-40bb-9ec8-905e41e041aa__description-des-bases-de-donnees-onisr-annees-2005-a-2020.pdf.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "78c45763-d170-4d51-a881-e3147802d7ee",
+      "title": "usagers-2020.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111817/usagers-2020.csv",
+      "format": "csv",
+      "last_modified": "2021-11-10T11:18:20.443000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "2c99198f42ade793dac840cad965a563f984988c"
+      },
+      "published_checksum_matches": true,
+      "sha256": "083adb9f2658ffca92c8348f9db34234aab777cb6c897c3a2539a64b889bca8e",
+      "bytes": 10054646,
+      "downloaded_at": "2026-12-05T20:10:11.205347+00:00",
+      "stored_as": "accidents/78c45763-d170-4d51-a881-e3147802d7ee__usagers-2020.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "a66be22f-c346-49af-b196-71df24702250",
+      "title": "vehicules-2020.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111722/vehicules-2020.csv",
+      "format": "csv",
+      "last_modified": "2021-11-10T11:17:30.702000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "1dff8742e6af1d06a9e288d5abedaeaa859cb6d1"
+      },
+      "published_checksum_matches": true,
+      "sha256": "bcf5f94ccd6eb56b54f9f23b6ed5658604fd488e721c82f337d664f0d29fc043",
+      "bytes": 5492931,
+      "downloaded_at": "2026-12-05T20:10:14.627441+00:00",
+      "stored_as": "accidents/a66be22f-c346-49af-b196-71df24702250__vehicules-2020.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "e85c41f7-d4ea-4faf-877f-ab69a620ce21",
+      "title": "lieux-2020.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111603/lieux-2020.csv",
+      "format": "csv",
+      "last_modified": "2021-11-10T11:16:08.474000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "73a8a21443641b919e8af2489e27dca714f60daa"
+      },
+      "published_checksum_matches": true,
+      "sha256": "2e1c8408f80edeacfe61ceba06094c6652bebcd91ca51b917ee79a03b0fd0785",
+      "bytes": 4521088,
+      "downloaded_at": "2026-12-05T20:10:17.578771+00:00",
+      "stored_as": "accidents/e85c41f7-d4ea-4faf-877f-ab69a620ce21__lieux-2020.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "07a88205-83c1-4123-a993-cba5331e8ae0",
+      "title": "caracteristiques-2020.csv",
+      "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111202/caracteristiques-2020.csv",
+      "format": "csv",
+      "last_modified": "2021-11-10T11:12:08.960000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "aecac31214d34667a7a2c8ab179fbd25d1fe0794"
+      },
+      "published_checksum_matches": true,
+      "sha256": "5162035d7933b3e9e94bf16d9af1bf26e98513f3e09ca4b4514b5893f38a43ee",
+      "bytes": 5655584,
+      "downloaded_at": "2026-12-05T20:10:21.319913+00:00",
+      "stored_as": "accidents/07a88205-83c1-4123-a993-cba5331e8ae0__caracteristiques-2020.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "36b1b7b3-84b4-4901-9163-59ae8a9e3028",
+      "title": "usagers-2019.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104232/usagers-2019.csv",
+      "format": "csv",
+      "last_modified": "2020-11-05T10:42:42.234000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "8fba99e9246ee57454e726013ec4f1895831f6c3"
+      },
+      "published_checksum_matches": true,
+      "sha256": "43e3fa9c6a51d3c964985b2e086df91bc5474b205837c4b64b835083f1349f1a",
+      "bytes": 12454879,
+      "downloaded_at": "2026-12-05T20:10:27.374708+00:00",
+      "stored_as": "accidents/36b1b7b3-84b4-4901-9163-59ae8a9e3028__usagers-2019.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "780cd335-5048-4bd6-a841-105b44eb2667",
+      "title": "vehicules-2019.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104310/vehicules-2019.csv",
+      "format": "csv",
+      "last_modified": "2020-11-05T10:43:20.008000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "2841608bf5e40943578570edd53f31357d46a975"
+      },
+      "published_checksum_matches": true,
+      "sha256": "46d0ea37648f778a9e6874eadda45350089a89d01eecd4cdc12f79ae7f09df57",
+      "bytes": 6921630,
+      "downloaded_at": "2026-12-05T20:10:36.485665+00:00",
+      "stored_as": "accidents/780cd335-5048-4bd6-a841-105b44eb2667__vehicules-2019.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "2ad65965-36a1-4452-9c08-61a6c874e3e6",
+      "title": "lieux-2019.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104338/lieux-2019.csv",
+      "format": "csv",
+      "last_modified": "2020-11-05T10:43:45.165000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "bab1d2f6a2799a24fd59bbc29b2bae4d6783a81a"
+      },
+      "published_checksum_matches": true,
+      "sha256": "2e39d84e99c2eee776f98ac6a9dbb124f0083252a64329d3f9da1a01954ceab9",
+      "bytes": 5390071,
+      "downloaded_at": "2026-12-05T20:10:39.859294+00:00",
+      "stored_as": "accidents/2ad65965-36a1-4452-9c08-61a6c874e3e6__lieux-2019.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "e22ba475-45a3-46ac-a0f7-9ca9ed1e283a",
+      "title": "caracteristiques-2019.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104400/caracteristiques-2019.csv",
+      "format": "csv",
+      "last_modified": "2020-11-05T10:44:06.669000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "c1008e98ae4d6433cc79b16a5dbf95ffed116d55"
+      },
+      "published_checksum_matches": true,
+      "sha256": "501e5e520af20555b46d8191874ba0cda78cea9cdf6506eae72857ad21cad4d4",
+      "bytes": 6998722,
+      "downloaded_at": "2026-12-05T20:10:44.376599+00:00",
+      "stored_as": "accidents/e22ba475-45a3-46ac-a0f7-9ca9ed1e283a__caracteristiques-2019.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "8d4df329-bbbb-434c-9f1f-596d78ad529f",
+      "title": "description-des-bases-de-donnees-onisr-annees-2005-a-2018.pdf",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-112328/description-des-bases-de-donnees-onisr-annees-2005-a-2018.pdf",
+      "format": "pdf",
+      "last_modified": "2025-03-11T13:55:09.058000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "a6d2def896baca56f95f2ec06df76444e215c928"
+      },
+      "published_checksum_matches": true,
+      "sha256": "0978bc16606f923dd65a3f0225c9fb83862fffc3a002b38dde7975d77a0acfae",
+      "bytes": 55556,
+      "downloaded_at": "2026-12-05T20:10:45.134043+00:00",
+      "stored_as": "accidents/8d4df329-bbbb-434c-9f1f-596d78ad529f__description-des-bases-de-donnees-onisr-annees-2005-a-2018.pdf.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "72b251e1-d5e1-4c46-a1c2-c65f1b26549a",
+      "title": "usagers-2018.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-112100/usagers-2018.csv",
+      "format": "csv",
+      "last_modified": "2019-10-14T11:21:03.252000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "09e694689e537b41873a881cea7c9e60c20bda63"
+      },
+      "published_checksum_matches": true,
+      "sha256": "a7a732ffbd44567515bd12c29c06fb3d39089ac2a9d904528cfae6bea6b74fc5",
+      "bytes": 5273810,
+      "downloaded_at": "2026-12-05T20:10:48.239431+00:00",
+      "stored_as": "accidents/72b251e1-d5e1-4c46-a1c2-c65f1b26549a__usagers-2018.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "b4aaeede-1a80-4d76-8f97-543dad479167",
+      "title": "vehicules-2018.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-112113/vehicules-2018.csv",
+      "format": "csv",
+      "last_modified": "2019-10-14T11:21:17.316000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "6ae5b96eea246d96b2da38c083bc3c1361518be0"
+      },
+      "published_checksum_matches": true,
+      "sha256": "18a3c305028980aea9dea6b35775cf6ebe454bf10c03465078ac3c0224b5092c",
+      "bytes": 3657421,
+      "downloaded_at": "2026-12-05T20:10:51.315785+00:00",
+      "stored_as": "accidents/b4aaeede-1a80-4d76-8f97-543dad479167__vehicules-2018.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "d9d65ca1-16a3-4ea3-b7c8-2412c92b69d9",
+      "title": "lieux-2018.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-112036/lieux-2018.csv",
+      "format": "csv",
+      "last_modified": "2019-10-14T11:20:50.754000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "4335938b7a6d5f822076983d0a2bf6f393a38000"
+      },
+      "published_checksum_matches": true,
+      "sha256": "ae257b7cb3e38a6904988704c0af05b4ff7e07a90419458745bf1c949f37c678",
+      "bytes": 2781213,
+      "downloaded_at": "2026-12-05T20:10:53.920440+00:00",
+      "stored_as": "accidents/d9d65ca1-16a3-4ea3-b7c8-2412c92b69d9__lieux-2018.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "6eee0852-cbd7-447e-bd70-37c433029405",
+      "title": "caracteristiques-2018.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-111741/caracteristiques-2018.csv",
+      "format": "csv",
+      "last_modified": "2019-10-14T11:19:10.891000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b8aac5e59b7d053cfb1da67e30ec504caf772a0e"
+      },
+      "published_checksum_matches": true,
+      "sha256": "2beb46aa3848115dfead1679e538bb72826e7489da78f6c343265412b2895bd0",
+      "bytes": 4638375,
+      "downloaded_at": "2026-12-05T20:10:56.214646+00:00",
+      "stored_as": "accidents/6eee0852-cbd7-447e-bd70-37c433029405__caracteristiques-2018.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "07bfe612-0ad9-48ef-92d3-f5466f8465fe",
+      "title": "usagers-2017.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20180927-111153/usagers-2017.csv",
+      "format": "csv",
+      "last_modified": "2018-09-27T11:12:16.075000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "64d68ee89d73de5fea1c0668d7f9b95efe0900ef"
+      },
+      "published_checksum_matches": true,
+      "sha256": "203549d03199fa505ee9606b3c0ccf293f33df49440d77a8be7fb7c01c39a972",
+      "bytes": 5682910,
+      "downloaded_at": "2026-12-05T20:10:58.951079+00:00",
+      "stored_as": "accidents/07bfe612-0ad9-48ef-92d3-f5466f8465fe__usagers-2017.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "d6103d0c-6db5-466f-b724-91cbea521533",
+      "title": "vehicules-2017.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191104-164430/vehicules-2017.csv",
+      "format": "csv",
+      "last_modified": "2019-11-04T16:44:48.001000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "76d8239e29c91ceda823fa54ebe69c3472b5fe61"
+      },
+      "published_checksum_matches": true,
+      "sha256": "cb2ee4e331d028da49ce4785c16bc9228c9d90b545a3456d494c22772fe38e9f",
+      "bytes": 3830940,
+      "downloaded_at": "2026-12-05T20:11:01.197489+00:00",
+      "stored_as": "accidents/d6103d0c-6db5-466f-b724-91cbea521533__vehicules-2017.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "9b76a7b6-3eef-4864-b2da-1834417e305c",
+      "title": "lieux-2017.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20180927-111131/lieux-2017.csv",
+      "format": "csv",
+      "last_modified": "2018-09-27T11:11:40.277000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "dc2cbf23dd9f758e9025dec2a5c942808bff2429"
+      },
+      "published_checksum_matches": true,
+      "sha256": "cb21c62f952d5df34fc199bba943763ba41c9f1ab26120ac08e16c3bf364400c",
+      "bytes": 3143147,
+      "downloaded_at": "2026-12-05T20:11:03.609333+00:00",
+      "stored_as": "accidents/9b76a7b6-3eef-4864-b2da-1834417e305c__lieux-2017.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "9a7d408b-dd72-4959-ae7d-c854ec505354",
+      "title": "caracteristiques-2017.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20180927-111012/caracteristiques-2017.csv",
+      "format": "csv",
+      "last_modified": "2018-09-27T11:10:59.503000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "899717f2c942ff45c53ef1a753faa0d58a7c02c5"
+      },
+      "published_checksum_matches": true,
+      "sha256": "d369ef338ffcaf43006b4f7b8358a8134402e1ac5f0107087320792a8fa0a2a6",
+      "bytes": 4851687,
+      "downloaded_at": "2026-12-05T20:11:09.141278+00:00",
+      "stored_as": "accidents/9a7d408b-dd72-4959-ae7d-c854ec505354__caracteristiques-2017.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "e4c6f4fe-7c68-4a1d-9bb6-b0f1f5d45526",
+      "title": "usagers_2016.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20170915-153940/usagers_2016.csv",
+      "format": "csv",
+      "last_modified": "2017-09-15T15:39:49.469000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "d84b5670b19797b0324454d4fa2fec8d87436a90"
+      },
+      "published_checksum_matches": true,
+      "sha256": "1efec676fdadf9eeba3205f7884ff4781513200d7e76764eaee7981034808d52",
+      "bytes": 5572527,
+      "downloaded_at": "2026-12-05T20:11:12.700167+00:00",
+      "stored_as": "accidents/e4c6f4fe-7c68-4a1d-9bb6-b0f1f5d45526__usagers_2016.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "be2191a6-a7cd-446f-a9fc-8d698688eb9e",
+      "title": "vehicules_2016.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20170915-153958/vehicules_2016.csv",
+      "format": "csv",
+      "last_modified": "2017-09-15T15:40:02.800000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "5213df7a0019410df564306881faa87b755af0c9"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9305560392dffd57ca63b9ec2e1021742679d6eadad418df743f630b64ea717a",
+      "bytes": 3771018,
+      "downloaded_at": "2026-12-05T20:11:15.927600+00:00",
+      "stored_as": "accidents/be2191a6-a7cd-446f-a9fc-8d698688eb9e__vehicules_2016.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "08b77510-39c4-4761-bf02-19457264790f",
+      "title": "lieux_2016.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20170915-153921/lieux_2016.csv",
+      "format": "csv",
+      "last_modified": "2017-09-15T15:39:31.851000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0d1bbec2363f235172a3d6da3f4dd867fcbbdfe5"
+      },
+      "published_checksum_matches": true,
+      "sha256": "a43bb12bf48c00c7474bdc6e94da0ed12b452f469a3825b594f91af402a6f456",
+      "bytes": 3089397,
+      "downloaded_at": "2026-12-05T20:11:18.055911+00:00",
+      "stored_as": "accidents/08b77510-39c4-4761-bf02-19457264790f__lieux_2016.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "96aadc9f-0b55-4e9a-a70e-c627ed97e6f7",
+      "title": "caracteristiques_2016.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20170915-153739/caracteristiques_2016.csv",
+      "format": "csv",
+      "last_modified": "2017-09-15T15:37:54.486000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "140fb0120ac3ac26f31c4771c10f9cf52b69f677"
+      },
+      "published_checksum_matches": true,
+      "sha256": "80367f9b96cb99226ad64af48bbf1c9213f3390c29da0010bdd37ee997c69116",
+      "bytes": 4557000,
+      "downloaded_at": "2026-12-05T20:11:21.700921+00:00",
+      "stored_as": "accidents/96aadc9f-0b55-4e9a-a70e-c627ed97e6f7__caracteristiques_2016.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "b43a4237-9359-4217-b833-8d3dc29a6c24",
+      "title": "usagers_2015.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-181344/usagers_2015.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:13:47.590000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "bb373de23c58b58422294fb26df8ad61c18ea2da"
+      },
+      "published_checksum_matches": true,
+      "sha256": "bbbcbba67de8fc60676f0724a96eb1c3b284e46303e2962854b06d65b5661f5f",
+      "bytes": 5447072,
+      "downloaded_at": "2026-12-05T20:11:24.507834+00:00",
+      "stored_as": "accidents/b43a4237-9359-4217-b833-8d3dc29a6c24__usagers_2015.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "3420157e-7d23-4832-a710-a3a2f2df909c",
+      "title": "vehicules_2015.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20161020-154735/vehicules_2015.csv",
+      "format": "csv",
+      "last_modified": "2016-10-20T15:47:48.512000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "94fe584cc7d9b0339cdb6ae17321425bf956fd46"
+      },
+      "published_checksum_matches": true,
+      "sha256": "0a2a4d7ded0dfbbcf5b337661cc71deba13fc43df5790f0893aba5ab7cb439a2",
+      "bytes": 3691553,
+      "downloaded_at": "2026-12-05T20:11:27.474987+00:00",
+      "stored_as": "accidents/3420157e-7d23-4832-a710-a3a2f2df909c__vehicules_2015.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "31db21ef-4328-4c5e-bf3d-66a8fe82e6a2",
+      "title": "lieux_2015.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-181257/lieux_2015.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:13:01.418000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b6b20f830d04821ad49cf2664c31b1b26d675c53"
+      },
+      "published_checksum_matches": true,
+      "sha256": "42a682cd3ad3bfa08b00f0d8688182b0a333069b71bc9b768d91bef31ae3b2ff",
+      "bytes": 3051759,
+      "downloaded_at": "2026-12-05T20:11:34.460503+00:00",
+      "stored_as": "accidents/31db21ef-4328-4c5e-bf3d-66a8fe82e6a2__lieux_2015.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "185fbdc7-d4c5-4522-888e-ac9550718f71",
+      "title": "caracteristiques_2015.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-181230/caracteristiques_2015.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:12:39.487000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "ccc5d368f8bc77bfce36b949e855f5b720d1072f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "64e78206b1715426ec44c0162117929d37799bdaa3aef3362e0d2693924ec252",
+      "bytes": 4369670,
+      "downloaded_at": "2026-12-05T20:11:38.160293+00:00",
+      "stored_as": "accidents/185fbdc7-d4c5-4522-888e-ac9550718f71__caracteristiques_2015.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "457c10ff-ea6c-4238-9af1-d8dc62b896d4",
+      "title": "usagers_2014.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153501/usagers_2014.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:35:19.235000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9f5b5d4fc264ab68133a6cf44a2c94437b80357d"
+      },
+      "published_checksum_matches": true,
+      "sha256": "7cdf0aeb7b5845436c533fb305d4f930dba7f263cc9ad22c8c4a6c9e387f3b98",
+      "bytes": 5530581,
+      "downloaded_at": "2026-12-05T20:11:41.097804+00:00",
+      "stored_as": "accidents/457c10ff-ea6c-4238-9af1-d8dc62b896d4__usagers_2014.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "86c64436-427f-4042-a4ee-ed0aa31bac76",
+      "title": "vehicules_2014.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153355/vehicules_2014.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:33:56.478000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "08b7df52b5ee1f5ad32d640ea10637651752c350"
+      },
+      "published_checksum_matches": true,
+      "sha256": "a4ba7f5f616df26b027caeb20fa93f5751063c1397b15e8c2aae5bb36b2255ca",
+      "bytes": 3764942,
+      "downloaded_at": "2026-12-05T20:11:43.485680+00:00",
+      "stored_as": "accidents/86c64436-427f-4042-a4ee-ed0aa31bac76__vehicules_2014.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "617af155-1b7c-41d6-9504-576878c4d9af",
+      "title": "lieux_2014.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153618/lieux_2014.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:36:18.842000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "586f9dea26cd1f7186f161e2eb60988afb7f20a9"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9aa6312d9bf2927c6b0b8cd13e05861a36b7d9d4e989133e8053bc5a5953ef93",
+      "bytes": 3117862,
+      "downloaded_at": "2026-12-05T20:11:45.644726+00:00",
+      "stored_as": "accidents/617af155-1b7c-41d6-9504-576878c4d9af__lieux_2014.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "85dfe8c6-589f-4e76-8a07-9f59e49ec10d",
+      "title": "caracteristiques_2014.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153701/caracteristiques_2014.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:37:01.804000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "ca4744111c814b8f5374ca84c48d89b7a67d207f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "5161d8614d4ecb6d851f75b0d326b14f76b564f3da362dad9e9ddea69ff2b12d",
+      "bytes": 4355745,
+      "downloaded_at": "2026-12-05T20:11:48.182968+00:00",
+      "stored_as": "accidents/85dfe8c6-589f-4e76-8a07-9f59e49ec10d__caracteristiques_2014.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "af4349c5-0293-4639-8694-b8b628bfc6c3",
+      "title": "usagers_2013.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153902/usagers_2013.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:39:07.586000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9844dfc7d9ea625ee758851b11d2667caf27f22b"
+      },
+      "published_checksum_matches": true,
+      "sha256": "f3931b137465081ba2a8b0b3229267de95b2f421e698b5a890aaf280e0e8cbec",
+      "bytes": 5384167,
+      "downloaded_at": "2026-12-05T20:11:51.219942+00:00",
+      "stored_as": "accidents/af4349c5-0293-4639-8694-b8b628bfc6c3__usagers_2013.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "3c059a3c-4624-4513-b3a4-2b18c48dfd47",
+      "title": "vehicules_2013.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153739/vehicules_2013.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:37:39.897000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "90992964e71bc3a0dd32261c44e8e28c6507a7ea"
+      },
+      "published_checksum_matches": true,
+      "sha256": "700f48a05adac60b81a82c6c10f8b3154fd41566e485483b7835a3963a279fd1",
+      "bytes": 3659996,
+      "downloaded_at": "2026-12-05T20:11:53.423838+00:00",
+      "stored_as": "accidents/3c059a3c-4624-4513-b3a4-2b18c48dfd47__vehicules_2013.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "1e00e4dd-e204-4a08-9e10-9b8a02791ba9",
+      "title": "lieux_2013.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153935/lieux_2013.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:39:51.325000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0b5ad9850291a4736b113171bc70aa078230a8d0"
+      },
+      "published_checksum_matches": true,
+      "sha256": "e2c3423b26c34197eef122e6acd48bac2f6d9d7c2ff814c4c81f984d2e2b9133",
+      "bytes": 3038635,
+      "downloaded_at": "2026-12-05T20:11:59.309451+00:00",
+      "stored_as": "accidents/1e00e4dd-e204-4a08-9e10-9b8a02791ba9__lieux_2013.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "18b1a57a-57bf-4bf1-b9ee-dfa5a3154225",
+      "title": "caracteristiques_2013.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154105/caracteristiques_2013.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:41:06.380000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "7cad7d67dc3c553d1f467d4200fe466f586ef590"
+      },
+      "published_checksum_matches": true,
+      "sha256": "46cfe1e01ec49d88dbb227685a96287cc4a342b8fc29a7b8b02f12b4ed272f73",
+      "bytes": 4225215,
+      "downloaded_at": "2026-12-05T20:12:03.355591+00:00",
+      "stored_as": "accidents/18b1a57a-57bf-4bf1-b9ee-dfa5a3154225__caracteristiques_2013.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "a19e060e-1c18-4272-ac4e-d4745ab8fade",
+      "title": "usagers_2012.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154306/usagers_2012.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:43:57.064000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "24fd335b884ac60c7383fd53c94ab434c5000264"
+      },
+      "published_checksum_matches": true,
+      "sha256": "53d0a0a8cf2ec1538cf608e1b86e847cbc23d019877cd7a894842ed56002c7c9",
+      "bytes": 5800528,
+      "downloaded_at": "2026-12-05T20:12:06.281891+00:00",
+      "stored_as": "accidents/a19e060e-1c18-4272-ac4e-d4745ab8fade__usagers_2012.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "48683290-0d4d-429a-8fb6-977887098d5d",
+      "title": "vehicules_2012.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154148/vehicules_2012.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:41:48.995000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0dadd80c0992e42e14b1b84d7fbb8c19681328cb"
+      },
+      "published_checksum_matches": true,
+      "sha256": "eb61e6540b96195d9fd18f17dac936640803c7d974a2ef59766abf87cafcccc2",
+      "bytes": 3914820,
+      "downloaded_at": "2026-12-05T20:12:10.247451+00:00",
+      "stored_as": "accidents/48683290-0d4d-429a-8fb6-977887098d5d__vehicules_2012.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "59cc1244-2397-430a-8afb-6a0a071ff4d2",
+      "title": "lieux_2012.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154334/lieux_2012.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:43:35.181000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "07794dcba469d142b290f4dfcad3b67e643feac0"
+      },
+      "published_checksum_matches": true,
+      "sha256": "95b239df26ee5c7cc5de288ff10888d28722ab1133ded6a2c6f31d721381b1ac",
+      "bytes": 3237879,
+      "downloaded_at": "2026-12-05T20:12:12.389342+00:00",
+      "stored_as": "accidents/59cc1244-2397-430a-8afb-6a0a071ff4d2__lieux_2012.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "b2518ec1-6529-47bc-9d55-40e2effeb0e7",
+      "title": "caracteristiques_2012.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154431/caracteristiques_2012.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:44:32.090000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "416f76ef1b87a01e110fa3ddd25626f61f911c13"
+      },
+      "published_checksum_matches": true,
+      "sha256": "23c3356a24ca415eb8fe73ca170d393193e2c66036ea7df8237d02be053d5dc7",
+      "bytes": 4477777,
+      "downloaded_at": "2026-12-05T20:12:14.692996+00:00",
+      "stored_as": "accidents/b2518ec1-6529-47bc-9d55-40e2effeb0e7__caracteristiques_2012.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "bd946492-31b3-428e-8494-a1e203bdc9cc",
+      "title": "usagers_2011.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154656/usagers_2011.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:46:56.981000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9c21e7159f7dfcfb1e8e99d737dbd64fa42bd30b"
+      },
+      "published_checksum_matches": true,
+      "sha256": "f60ebf7f6262059fd47f947acf134d4ee4d443adfe6753b745d0c60cbd8e5619",
+      "bytes": 6215367,
+      "downloaded_at": "2026-12-05T20:12:17.853265+00:00",
+      "stored_as": "accidents/bd946492-31b3-428e-8494-a1e203bdc9cc__usagers_2011.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "569e3f44-ff4c-4a25-bb45-f4a3646b392d",
+      "title": "vehicules_2011.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154842/vehicules_2011.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:48:42.939000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e2eb5d63e775f33866bbe8d1c05896a45cec42dc"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9553ec8e4f6806409dc51b37780cc45a20e92d3d3be4893181e279ab10acabe0",
+      "bytes": 4212181,
+      "downloaded_at": "2026-12-05T20:12:20.477094+00:00",
+      "stored_as": "accidents/569e3f44-ff4c-4a25-bb45-f4a3646b392d__vehicules_2011.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "26d37f6b-3603-42b0-a779-bbeaa19af4a6",
+      "title": "lieux_2011.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154632/lieux_2011.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:46:33.258000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0236faea562a5d073e8fca2cf1b055dba9c6a05f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "1970f594ca7ceeeb23f065204af64bc67704903f7b2db782659448242c09a9db",
+      "bytes": 3498239,
+      "downloaded_at": "2026-12-05T20:12:23.392483+00:00",
+      "stored_as": "accidents/26d37f6b-3603-42b0-a779-bbeaa19af4a6__lieux_2011.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "37991267-8a15-4a9d-9b1c-ff3e6bea3625",
+      "title": "caracteristiques_2011.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154723/caracteristiques_2011.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:47:26.721000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "1c3bbd767dc2bedd63f9abf2413c8d0fed69ea37"
+      },
+      "published_checksum_matches": true,
+      "sha256": "9649de4bb4552026ff916c2216276f7171b395e1eb90d5699b3c1aad5309543e",
+      "bytes": 4800826,
+      "downloaded_at": "2026-12-05T20:12:25.820796+00:00",
+      "stored_as": "accidents/37991267-8a15-4a9d-9b1c-ff3e6bea3625__caracteristiques_2011.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "c5e5664d-1483-41da-a4c6-5f1727d7a353",
+      "title": "usagers_2010.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-155001/usagers_2010.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:50:02.825000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "629243104b558dd1431b8020d2ba0d0fa4005b17"
+      },
+      "published_checksum_matches": true,
+      "sha256": "1128bcb566a6596b08caca3195cd721d5bc7e2410bc8df5a41198281d6a3869a",
+      "bytes": 6452803,
+      "downloaded_at": "2026-12-05T20:12:29.008812+00:00",
+      "stored_as": "accidents/c5e5664d-1483-41da-a4c6-5f1727d7a353__usagers_2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "4dd8a9ea-785f-4e3f-8f83-3838a60ac7f5",
+      "title": "vehicules_2010.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154916/vehicules_2010.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:49:16.423000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b10411c5cff36135b2dd5214ac5493c47634b47f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "c282b727c6b4c4d7acd19795410d60b630376fc1e1e3587ea914acd56b2478d2",
+      "bytes": 4356280,
+      "downloaded_at": "2026-12-05T20:12:36.354585+00:00",
+      "stored_as": "accidents/4dd8a9ea-785f-4e3f-8f83-3838a60ac7f5__vehicules_2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "86577e9c-56ab-4673-95cb-3351e804fc03",
+      "title": "lieux_2010.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154939/lieux_2010.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:49:40.407000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "2ece31d50a0093a35ff6bb9d327e4c819d0664ef"
+      },
+      "published_checksum_matches": true,
+      "sha256": "0984c15171beac7bc583d118d9feeccc85b090e653ef7dd3e56f6363872ffdd8",
+      "bytes": 3645616,
+      "downloaded_at": "2026-12-05T20:12:39.089722+00:00",
+      "stored_as": "accidents/86577e9c-56ab-4673-95cb-3351e804fc03__lieux_2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "decdfe8c-38ff-4a06-b7fc-615785f2914d",
+      "title": "caracteristiques_2010.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-155035/caracteristiques_2010.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T15:50:35.777000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "69cc3aabf31a1470c9a2eb022fe91ee3af9bd5f5"
+      },
+      "published_checksum_matches": true,
+      "sha256": "7f87044b8990707056f22531143838698e5a3f8d19cc92ac77b56d824f765861",
+      "bytes": 4997218,
+      "downloaded_at": "2026-12-05T20:12:43.625920+00:00",
+      "stored_as": "accidents/decdfe8c-38ff-4a06-b7fc-615785f2914d__caracteristiques_2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "2387db3d-11ee-4df4-aa31-4c3c748244d4",
+      "title": "usagers_2009.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160422-112105/usagers_2009.csv",
+      "format": "csv",
+      "last_modified": "2016-04-22T11:21:13.128000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "d30f15010ed238f75790730dddb50e0fc3041e07"
+      },
+      "published_checksum_matches": true,
+      "sha256": "3b0dac1c6162d8762ae3a040de2c23b742d39f6c17384c7c003bf2fa5714b0fc",
+      "bytes": 6943989,
+      "downloaded_at": "2026-12-05T20:12:48.333624+00:00",
+      "stored_as": "accidents/2387db3d-11ee-4df4-aa31-4c3c748244d4__usagers_2009.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "787ba26e-2588-47aa-b73d-346f120f9c59",
+      "title": "vehicules_2009.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160422-112123/vehicules_2009.csv",
+      "format": "csv",
+      "last_modified": "2016-04-22T11:21:28.400000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e2be7e3024271efc3576c08c3622f1980c8d85b1"
+      },
+      "published_checksum_matches": true,
+      "sha256": "768e88375ab316600e5e6fc5cb7ad9df9e59e084f75567f6d97956de0e13836a",
+      "bytes": 4674035,
+      "downloaded_at": "2026-12-05T20:12:51.392187+00:00",
+      "stored_as": "accidents/787ba26e-2588-47aa-b73d-346f120f9c59__vehicules_2009.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "0a25081b-89b6-4f7c-9d31-72ec679f0abf",
+      "title": "lieux_2009.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160422-112018/lieux_2009.csv",
+      "format": "csv",
+      "last_modified": "2016-04-22T11:20:41.112000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "758c3f8afb85ee527422a08756ff285b4f080c83"
+      },
+      "published_checksum_matches": true,
+      "sha256": "7afd67b2247bcb490e6a5e19335eac850cd3d8b42366ab894c10a789d73cdc6c",
+      "bytes": 4073810,
+      "downloaded_at": "2026-12-05T20:12:56.331017+00:00",
+      "stored_as": "accidents/0a25081b-89b6-4f7c-9d31-72ec679f0abf__lieux_2009.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "fdfacdb9-f48e-4759-bae5-48d063216acb",
+      "title": "caracteristiques_2009.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160422-111851/caracteristiques_2009.csv",
+      "format": "csv",
+      "last_modified": "2016-04-22T11:19:00.987000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "87830e5206c38b3e995c7e334ff05b9df7f2ce89"
+      },
+      "published_checksum_matches": true,
+      "sha256": "13319ccfd74a5c41deeeaf3ea79d48ac35f3b472dd508405eb30ef4b6365674d",
+      "bytes": 4792491,
+      "downloaded_at": "2026-12-05T20:13:01.712410+00:00",
+      "stored_as": "accidents/fdfacdb9-f48e-4759-bae5-48d063216acb__caracteristiques_2009.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "433e26cf-d4c8-4dd9-b3f2-ecbc8a8f0509",
+      "title": "usagers_2008.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180838/usagers_2008.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:09:01.501000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "84a6ccec258d87c80bf6a1c2b943e3c35af31987"
+      },
+      "published_checksum_matches": true,
+      "sha256": "de77d42911592f5db727d584164c8890f37ffe65f8978185209825945e5d4c2a",
+      "bytes": 7180190,
+      "downloaded_at": "2026-12-05T20:13:05.106369+00:00",
+      "stored_as": "accidents/433e26cf-d4c8-4dd9-b3f2-ecbc8a8f0509__usagers_2008.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "6d9e4024-8207-4020-ae4c-5b83504e7268",
+      "title": "vehicules_2008.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180912/vehicules_2008.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:09:18.569000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "0720df86810e9c4280bc5a4a351885d68b5314f9"
+      },
+      "published_checksum_matches": true,
+      "sha256": "01d24c028ef6c90d4caac3f68b18b8e235eb7bc670313f8243a01c4bedf1a0d6",
+      "bytes": 4848829,
+      "downloaded_at": "2026-12-05T20:13:07.868819+00:00",
+      "stored_as": "accidents/6d9e4024-8207-4020-ae4c-5b83504e7268__vehicules_2008.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "237a4d23-1b66-43fb-8832-2f89fbbc6beb",
+      "title": "lieux_2008.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180956/lieux_2008.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:10:06.259000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "6a18e95a3998e9c9b0e6d5c8c7d558fc9dd3a882"
+      },
+      "published_checksum_matches": true,
+      "sha256": "d3a4cf21aa6cff0156c39f45e8e70675d086b5b3c6d48806003b879b1ac4947f",
+      "bytes": 4334201,
+      "downloaded_at": "2026-12-05T20:13:10.686659+00:00",
+      "stored_as": "accidents/237a4d23-1b66-43fb-8832-2f89fbbc6beb__lieux_2008.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "722ebb99-c8b2-4635-bf8d-125dd280ee42",
+      "title": "caracteristiques_2008.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180939/caracteristiques_2008.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:09:47.599000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "db40ea61d9a6f12f2ea9c80ad9da8b0a1217aac8"
+      },
+      "published_checksum_matches": true,
+      "sha256": "78e549491020b55ba20f7f7e7ff01293d925c0801982d2dc016c379d18508c7f",
+      "bytes": 5254620,
+      "downloaded_at": "2026-12-05T20:13:13.554622+00:00",
+      "stored_as": "accidents/722ebb99-c8b2-4635-bf8d-125dd280ee42__caracteristiques_2008.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "c5c30fc2-9bfd-4bcd-b45b-f01a31f1d087",
+      "title": "usagers_2007.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180535/usagers_2007.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:05:40.447000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "2137778ac815319fa7cbe420f0871f536bf86191"
+      },
+      "published_checksum_matches": true,
+      "sha256": "4352fcfab5af7ed21785a84592c1e49f09478e84d5ba21e4bddce8a3b6d26fee",
+      "bytes": 7914032,
+      "downloaded_at": "2026-12-05T20:13:16.769606+00:00",
+      "stored_as": "accidents/c5c30fc2-9bfd-4bcd-b45b-f01a31f1d087__usagers_2007.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "6e905a7a-c48d-4f5c-a0bb-54b83c8dfe5f",
+      "title": "vehicules_2007.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180604/vehicules_2007.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:06:22.483000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "9170080d6a0b469335c4d9e5028d33d722c1812d"
+      },
+      "published_checksum_matches": true,
+      "sha256": "027ec8946eed0249340943780bd9a8e254faa009fd3ccd20d7d2220e51644be6",
+      "bytes": 5332863,
+      "downloaded_at": "2026-12-05T20:13:19.631514+00:00",
+      "stored_as": "accidents/6e905a7a-c48d-4f5c-a0bb-54b83c8dfe5f__vehicules_2007.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "1d967969-c3d2-45c6-adc7-b3b72a8c6e89",
+      "title": "lieux_2007.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180717/lieux_2007.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:07:29.589000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "615e0731348a3ef9ab2b5a8f4951a5465039b89b"
+      },
+      "published_checksum_matches": true,
+      "sha256": "89821fd06860da95e128f4cd5c8d7399c0dac4e00c4d596b9f73e2b4dca3807d",
+      "bytes": 4740559,
+      "downloaded_at": "2026-12-05T20:13:23.648344+00:00",
+      "stored_as": "accidents/1d967969-c3d2-45c6-adc7-b3b72a8c6e89__lieux_2007.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "6fc7b169-4dfe-442c-8c28-8bd773aeddf8",
+      "title": "caracteristiques_2007.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180642/caracteristiques_2007.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:07:00.491000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "f2200e5b6d1f30c1c876a744375860dba782e171"
+      },
+      "published_checksum_matches": true,
+      "sha256": "f90404b5dd1da9b28fcbbc7fbd8ad59a20bbc0ab85aa0b2b5ef5bc4bda6a8887",
+      "bytes": 5747210,
+      "downloaded_at": "2026-12-05T20:13:27.142602+00:00",
+      "stored_as": "accidents/6fc7b169-4dfe-442c-8c28-8bd773aeddf8__caracteristiques_2007.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "ebb4c37e-1616-497d-b5ed-f8113bed2ae7",
+      "title": "usagers_2006.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180113/usagers_2006.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:01:21.114000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "09e88506131820fb7649c8c2d61c3b6a802c2b2f"
+      },
+      "published_checksum_matches": true,
+      "sha256": "a259984c27fb1afd62ca847e50c34fe2b772beb845954e8434d9e49f2d7ecd1c",
+      "bytes": 7853454,
+      "downloaded_at": "2026-12-05T20:13:31.388495+00:00",
+      "stored_as": "accidents/ebb4c37e-1616-497d-b5ed-f8113bed2ae7__usagers_2006.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "c3362179-9c39-4056-9503-ce00ea6b810e",
+      "title": "vehicules_2006.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180143/vehicules_2006.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:01:51.295000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b8451f1d4e8c56e3730741195ccf4c8affe15982"
+      },
+      "published_checksum_matches": true,
+      "sha256": "072ccadbbb93dd44bf1515389f6562e6453619e0363602d8baf72f4d175b69f3",
+      "bytes": 5265153,
+      "downloaded_at": "2026-12-05T20:13:34.700829+00:00",
+      "stored_as": "accidents/c3362179-9c39-4056-9503-ce00ea6b810e__vehicules_2006.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "28b1fbdc-f984-40d8-8614-236ee26adc7c",
+      "title": "lieux_2006.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180201/lieux_2006.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:02:08.089000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "8aeb8679955a89f737382a2326ce2ca359558b08"
+      },
+      "published_checksum_matches": true,
+      "sha256": "c268f562781747e50cd00df482c0e3534d31f884fb9da47fcd03e3e7a54c0244",
+      "bytes": 4697969,
+      "downloaded_at": "2026-12-05T20:13:37.430409+00:00",
+      "stored_as": "accidents/28b1fbdc-f984-40d8-8614-236ee26adc7c__lieux_2006.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "fafa33cf-50cb-4092-a819-d5209f684089",
+      "title": "caracteristiques_2006.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180009/caracteristiques_2006.csv",
+      "format": "csv",
+      "last_modified": "2016-09-09T18:00:49.368000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "b8f80353e0af17b40c18d46205202e847dc6c0da"
+      },
+      "published_checksum_matches": true,
+      "sha256": "bf6bf6c6970678af86c41f6719f8739d3db40d4d9f302ee86d8a4d3b58367af8",
+      "bytes": 5744935,
+      "downloaded_at": "2026-12-05T20:13:39.953348+00:00",
+      "stored_as": "accidents/fafa33cf-50cb-4092-a819-d5209f684089__caracteristiques_2006.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "cecdbd46-11f2-41fa-b0bd-e6e223de6b3c",
+      "title": "usagers_2005.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160913-160125/usagers_2005.csv",
+      "format": "csv",
+      "last_modified": "2016-09-13T16:01:29.888000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "ef9ebfaa320ca2b2c19647ea57b54e0923a58be9"
+      },
+      "published_checksum_matches": true,
+      "sha256": "aa089cd765104b62562b21442dc203e0eaadaf84a9f4cd4923b3eae0477173cc",
+      "bytes": 8292242,
+      "downloaded_at": "2026-12-05T20:13:43.515462+00:00",
+      "stored_as": "accidents/cecdbd46-11f2-41fa-b0bd-e6e223de6b3c__usagers_2005.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "924b962b-4400-4468-9f7d-0bdba28f51e9",
+      "title": "vehicules_2005.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160913-160144/vehicules_2005.csv",
+      "format": "csv",
+      "last_modified": "2016-09-13T16:01:54.729000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "76eecf85d5e2b8a67a75ea4fd5ed5d0d8d6ee74d"
+      },
+      "published_checksum_matches": true,
+      "sha256": "bd732d7c8402782184f7a5af3967ea9e3da549b1739c67727a0df882330ff02d",
+      "bytes": 5541321,
+      "downloaded_at": "2026-12-05T20:13:46.387180+00:00",
+      "stored_as": "accidents/924b962b-4400-4468-9f7d-0bdba28f51e9__vehicules_2005.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "3a3488e0-86a1-4917-b082-f3bdc25f6922",
+      "title": "lieux_2005.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160913-160102/lieux_2005.csv",
+      "format": "csv",
+      "last_modified": "2016-09-13T16:01:06.785000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "e5c717135fd327dd6d1a5cc63cddc934c63303e6"
+      },
+      "published_checksum_matches": true,
+      "sha256": "6828ccbbea9c797ac8fc51a34fe605e5683690c7a9affd656aa5682be4f64a05",
+      "bytes": 4929485,
+      "downloaded_at": "2026-12-05T20:13:49.457287+00:00",
+      "stored_as": "accidents/3a3488e0-86a1-4917-b082-f3bdc25f6922__lieux_2005.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "a47866f7-ece1-4de8-8d31-3a1b4f477e08",
+      "title": "caracteristiques_2005.csv",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160913-155958/caracteristiques_2005.csv",
+      "format": "csv",
+      "last_modified": "2016-09-13T16:00:08.699000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "45a0cf75fae7da0bfe777de4cc14025533c25aa8"
+      },
+      "published_checksum_matches": true,
+      "sha256": "da0269a1fcffb760d80de3ba7fad3c31d7d6782bf24b686736febb7ec6489614",
+      "bytes": 5943766,
+      "downloaded_at": "2026-12-05T20:13:53.196568+00:00",
+      "stored_as": "accidents/a47866f7-ece1-4de8-8d31-3a1b4f477e08__caracteristiques_2005.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "36496bab-a042-47bf-b08b-3c7467f2bddf",
+      "title": "Descriptif des variables pour le fichier des accidents, données agrégées de 2005 à 2010",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-155655/descriptif_des_variables_pour_le_fichier_de_2005_a_2010.pdf",
+      "format": "pdf",
+      "last_modified": "2019-10-14T11:16:08.722000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "54e432e9aa85c48de7a71910cc21a73897720ce3"
+      },
+      "published_checksum_matches": true,
+      "sha256": "aea5bb4e1270f35507c35f17150b7043cfdd551a2dcf595f8ae20037e0839398",
+      "bytes": 109757,
+      "downloaded_at": "2026-12-05T20:14:12.087864+00:00",
+      "stored_as": "accidents/36496bab-a042-47bf-b08b-3c7467f2bddf__descriptif_des_variables_pour_le_fichier_de_2005_a_2010.pdf.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "8f265278-cd03-4aa4-9f71-86b60d923c06",
+      "title": "Base de données agrégée des accidents corporels de la circulation de 2005 à 2010 pour France Métropolitaine",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-155510/donnees_agregees_de_2005_a_2010.csv",
+      "format": "csv",
+      "last_modified": "2015-08-06T16:04:05.039000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "a3331cb0e22467551448991b760d69bf613bbda8"
+      },
+      "published_checksum_matches": true,
+      "sha256": "7512b4a8b2c50bb827d880d91bfb0abc72ab4946d5354df7c3189c353d823df9",
+      "bytes": 30568607,
+      "downloaded_at": "2026-12-05T20:14:18.492794+00:00",
+      "stored_as": "accidents/8f265278-cd03-4aa4-9f71-86b60d923c06__donnees_agregees_de_2005_a_2010.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "accidents",
+      "resource_id": "706198f2-18a0-4663-9eb4-8011cb74b8c7",
+      "title": "Base de données agrégée des accidents corporels de la circulation de 2005 à 2010 pour les DOM",
+      "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-160218/donnees_agregees_de_2005_a_2010_pour_les_DOM.csv",
+      "format": "csv",
+      "last_modified": "2015-08-07T18:46:44.834000+00:00",
+      "published_checksum": {
+        "type": "sha1",
+        "value": "8610ee861d98c1869004b0c137f0399c4ff4ae54"
+      },
+      "published_checksum_matches": true,
+      "sha256": "02fe9f01b6c3858eb03d79f587f4601ad9762d98bbe896adaf093cfad8f08dff",
+      "bytes": 966375,
+      "downloaded_at": "2026-12-05T20:14:20.405537+00:00",
+      "stored_as": "accidents/706198f2-18a0-4663-9eb4-8011cb74b8c7__donnees_agregees_de_2005_a_2010_pour_les_DOM.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "5c1e4617-cdce-4ea4-9079-9361ce117bea",
+      "title": "Millésime 2026 : Communes des collectivités et territoires français d’outre-mer depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_outremer_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:39:12.567000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d2e2d3b376540d5c5e624e1cdf3d6a1959f6f24d6763268eec67883fe82ce748",
+      "bytes": 71020,
+      "downloaded_at": "2026-12-05T20:14:22.048621+00:00",
+      "stored_as": "cog/5c1e4617-cdce-4ea4-9079-9361ce117bea__v_commune_outremer_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "f47969be-310d-4871-b6c4-6005dbf46a00",
+      "title": "Millésime 2026 : Liste des communes des collectivités et territoires français d'outre-mer au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_comer_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:37:38.647000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "9ca82ec1104c9a2307ad368ab40e47afa801137845901ca844bb700dc8d7c9d8",
+      "bytes": 8012,
+      "downloaded_at": "2026-12-05T20:14:22.706098+00:00",
+      "stored_as": "cog/f47969be-310d-4871-b6c4-6005dbf46a00__v_commune_comer_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "9aea3179-6b3a-49c6-9d1f-787465c22b01",
+      "title": "Millésime 2026 : Collectivités et territoires français d’outre-mer depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_tom_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:35:54.451000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "6814a3ddedfa186557f5f7a10ff0f4c521f72fd388bdd430318d3d0d59b426bd",
+      "bytes": 5795,
+      "downloaded_at": "2026-12-05T20:14:23.382368+00:00",
+      "stored_as": "cog/9aea3179-6b3a-49c6-9d1f-787465c22b01__v_tom_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "62cf1ca1-f3db-4f49-bfa1-69aca93d34f1",
+      "title": "Millésime 2026 : Liste des collectivités et territoires français d'outre-mer au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_comer_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:15:52.324000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d1f08ba101abf50c0a5db5cf7b24a50397bf68706aa658e4027a4fb933f059ed",
+      "bytes": 785,
+      "downloaded_at": "2026-12-05T20:14:24.022208+00:00",
+      "stored_as": "cog/62cf1ca1-f3db-4f49-bfa1-69aca93d34f1__v_comer_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "eb836ef4-8be2-4a55-bfdb-eb1ad041933e",
+      "title": "Millésime 2026 : Communes depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:15:38.885000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "08c532ed8dade0a048aa4e1d72b8a25852a3aa05ce79c7911276031235d6eeee",
+      "bytes": 3440210,
+      "downloaded_at": "2026-12-05T20:14:32.286416+00:00",
+      "stored_as": "cog/eb836ef4-8be2-4a55-bfdb-eb1ad041933e__v_commune_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "1b96750d-08df-433b-a2d1-a8ea7545ece3",
+      "title": "Millésime 2026 : Liste des événements survenus aux communes, arrondissements municipaux, communes associées et communes déléguées depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_mvt_commune_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:15:18.781000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "8b339fad8232e97233af3fd9468715af845e2cf8b14cb67b24d9a301ef8645f1",
+      "bytes": 2076555,
+      "downloaded_at": "2026-12-05T20:14:37.449310+00:00",
+      "stored_as": "cog/1b96750d-08df-433b-a2d1-a8ea7545ece3__v_mvt_commune_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "9a00e057-a627-465b-a21f-8ffb8c8cac31",
+      "title": "Millésime 2026 : Codes extension et territoire de rattachement",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_codes_extension_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:24:46.801000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "8d9c77ffa087bde81bd066f3404724354893cc753b76f54cbdfb916ea27b965e",
+      "bytes": 15526,
+      "downloaded_at": "2026-12-05T20:14:38.156049+00:00",
+      "stored_as": "cog/9a00e057-a627-465b-a21f-8ffb8c8cac31__v_codes_extension_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "77cee87e-9d8f-4d06-8183-e07e20482565",
+      "title": "Millésime 2026 : Pays et territoires étrangers depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_pays_et_territoire_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:23:21.890000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "ec584a234189b4cb28eed0ce18ff1183cc10bd16aca17bb84c92520e92ac7d5a",
+      "bytes": 42634,
+      "downloaded_at": "2026-12-05T20:14:38.947381+00:00",
+      "stored_as": "cog/77cee87e-9d8f-4d06-8183-e07e20482565__v_pays_et_territoire_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "2ada949d-c383-4bbc-95f0-c01a3391d822",
+      "title": "Millésime 2026 : Pays et territoires étrangers au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_pays_territoire_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:22:04.222000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "0dd9d1e83cfba3229b77444747fab0bba7d0ac1acec0442e8e5123c72fa1502d",
+      "bytes": 18419,
+      "downloaded_at": "2026-12-05T20:14:39.558145+00:00",
+      "stored_as": "cog/2ada949d-c383-4bbc-95f0-c01a3391d822__v_pays_territoire_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "2f280951-f937-46c3-a695-cefd72d1e687",
+      "title": "Millésime 2026 : Liste des collectivités territoriales ayant les compétences départementales au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_ctcd_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T13:20:15.606000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "9af34d274d499479970bca153451f90fd9762904c9cb49343c7eb87539394b46",
+      "bytes": 14147,
+      "downloaded_at": "2026-12-05T20:14:40.143654+00:00",
+      "stored_as": "cog/2f280951-f937-46c3-a695-cefd72d1e687__v_ctcd_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "f7057d4e-0078-45de-95b7-2a0ce6594807",
+      "title": "Millésime 2026 : Liste des régions au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_region_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:14:25.562000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d903566d9c0d263389d279baea6761917b7460749a07bec8ba37dd8f2ff7d98a",
+      "bytes": 1245,
+      "downloaded_at": "2026-12-05T20:14:40.712479+00:00",
+      "stored_as": "cog/f7057d4e-0078-45de-95b7-2a0ce6594807__v_region_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "e5f32177-5841-4a46-9c17-f8ff94bd38fc",
+      "title": "Millésime 2026 : Liste des départements au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_departement_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:14:15.810000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "513900ca23edc682ef9b912d7bfc317129eac3a7d71ff19bc22b40ea4838e6eb",
+      "bytes": 6076,
+      "downloaded_at": "2026-12-05T20:14:41.254887+00:00",
+      "stored_as": "cog/e5f32177-5841-4a46-9c17-f8ff94bd38fc__v_departement_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "33393ce2-6b46-4354-b41f-17722423dd15",
+      "title": "Millésime 2026 : Liste des arrondissements au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_arrondissement_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:14:04.616000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "1cbd787e52dc8b758167ef1d447615e19d194f10284547fb06b4687dc13a4a80",
+      "bytes": 21989,
+      "downloaded_at": "2026-12-05T20:14:41.821897+00:00",
+      "stored_as": "cog/33393ce2-6b46-4354-b41f-17722423dd15__v_arrondissement_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "3fe51f74-7185-4782-9f57-339fc1d99b99",
+      "title": "Millésime 2026 : Liste des cantons (et pseudo-cantons) au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_canton_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:13:52.515000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "23631c3a3d694e9bf8d412a139defb04375bcb3bff1c21f9b53d9d923493dd61",
+      "bytes": 188007,
+      "downloaded_at": "2026-12-05T20:14:42.805129+00:00",
+      "stored_as": "cog/3fe51f74-7185-4782-9f57-339fc1d99b99__v_canton_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "c5800591-813b-4ce2-9a3f-739a9c5d9558",
+      "title": "Millésime 2026 : Liste des communes, arrondissements municipaux, communes déléguées et communes associées au 01/01/2026",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_2026.csv",
+      "format": "csv",
+      "last_modified": "2026-02-24T14:12:16.685000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "7be1153de3a63df48fa0ca77f8490c8a0c5c9c4eb12f5cec1ca7f70b0237b1d3",
+      "bytes": 3565935,
+      "downloaded_at": "2026-12-05T20:14:50.829185+00:00",
+      "stored_as": "cog/c5800591-813b-4ce2-9a3f-739a9c5d9558__v_commune_2026.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "45ecaa9c-1369-4a5c-a8f9-963498a2aea6",
+      "title": "Millésime 2025 : Communes des collectivités et territoires français d’outre-mer depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_commune_outremer_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T20:33:56.177217+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d938a03f85938e71263d462261db185a75636d142600cb9f419a9891169b933b",
+      "bytes": 71023,
+      "downloaded_at": "2026-12-05T20:14:51.639393+00:00",
+      "stored_as": "cog/45ecaa9c-1369-4a5c-a8f9-963498a2aea6__v_commune_outremer_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "b797d73d-663c-4d3d-baf0-2d24b2d3a321",
+      "title": "Millésime 2025 : Liste des communes des collectivités et territoires français d'outre-mer au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_commune_comer_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:32:14.632000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "678217ac84a7bf393571ec1541af23d6794cd545ffc8f8def2fded30bac8aae7",
+      "bytes": 8029,
+      "downloaded_at": "2026-12-05T20:14:52.172208+00:00",
+      "stored_as": "cog/b797d73d-663c-4d3d-baf0-2d24b2d3a321__v_commune_comer_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "d029bfb8-37a8-495a-92c7-27c35bfe8ff0",
+      "title": "Millésime 2025 : Collectivités et territoires français d’outre-mer depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_tom_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T20:33:57.829990+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "87fbba5adcc0bad1db34a1002f43338a2d3712730327efbdc815f8d6a6bf0812",
+      "bytes": 5795,
+      "downloaded_at": "2026-12-05T20:14:52.756813+00:00",
+      "stored_as": "cog/d029bfb8-37a8-495a-92c7-27c35bfe8ff0__v_tom_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "d4f01365-a3a7-41b2-9907-01a6cb42c9f2",
+      "title": "Millésime 2025 : Liste des collectivités et territoires français d'outre-mer au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_comer_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:30:37.920000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d1f08ba101abf50c0a5db5cf7b24a50397bf68706aa658e4027a4fb933f059ed",
+      "bytes": 785,
+      "downloaded_at": "2026-12-05T20:14:53.527827+00:00",
+      "stored_as": "cog/d4f01365-a3a7-41b2-9907-01a6cb42c9f2__v_comer_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "f8dc651e-de21-4b55-a3cc-66036fd30420",
+      "title": "Millésime 2025 : Communes depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_commune_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:29:04.263000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "1db91ea2d410b6e5bf4b4897b237936eef4d857ba5f03e88cbc98c7697016f39",
+      "bytes": 3438198,
+      "downloaded_at": "2026-12-05T20:15:01.848076+00:00",
+      "stored_as": "cog/f8dc651e-de21-4b55-a3cc-66036fd30420__v_commune_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "f0de309f-66f3-4b2b-8848-352ace54f9b3",
+      "title": "Millésime 2025 : Liste des événements survenus aux communes, arrondissements municipaux, communes associées et communes déléguées depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_mvt_commune_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:27:57.573000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "731fca6b9d330b70d654c3c019f43048df376a90dcb93414641526adc21d8c84",
+      "bytes": 2053190,
+      "downloaded_at": "2026-12-05T20:15:07.073692+00:00",
+      "stored_as": "cog/f0de309f-66f3-4b2b-8848-352ace54f9b3__v_mvt_commune_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "cd7441fd-9854-481e-85e1-86b5d1fd8831",
+      "title": "Millésime 2025 : Codes extension et territoire de rattachement",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_codes_extension_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:26:59.426000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "8d9c77ffa087bde81bd066f3404724354893cc753b76f54cbdfb916ea27b965e",
+      "bytes": 15526,
+      "downloaded_at": "2026-12-05T20:15:07.636917+00:00",
+      "stored_as": "cog/cd7441fd-9854-481e-85e1-86b5d1fd8831__v_codes_extension_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "4cd91b1b-684b-44e0-af86-77b623fcb5f2",
+      "title": "Millésime 2025 : Pays et territoires étrangers depuis 1943",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_pays_et_territoire_depuis_1943.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T14:25:57.526000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "ec584a234189b4cb28eed0ce18ff1183cc10bd16aca17bb84c92520e92ac7d5a",
+      "bytes": 42634,
+      "downloaded_at": "2026-12-05T20:15:09.283789+00:00",
+      "stored_as": "cog/4cd91b1b-684b-44e0-af86-77b623fcb5f2__v_pays_et_territoire_depuis_1943.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "3580bf65-1d11-4574-a2ca-903d64ad41bd",
+      "title": "Millésime 2025 : Pays et territoires étrangers au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_pays_territoire_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:40:08.862000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "5d9a8514a13c1b3fad7753632fdedaafa916385340d07a2f2ac50821041bdb9c",
+      "bytes": 18419,
+      "downloaded_at": "2026-12-05T20:15:09.889107+00:00",
+      "stored_as": "cog/3580bf65-1d11-4574-a2ca-903d64ad41bd__v_pays_territoire_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "8de9a48d-ed14-4c77-b9e0-f15be28e6cd6",
+      "title": "Millésime 2025 : Liste des collectivités territoriales ayant les compétences départementales au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_ctcd_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T20:14:52.566773+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "13c32b525cc63f083cd9a0f255f896fc54a4e10a630e3bb20f26212995753f06",
+      "bytes": 14154,
+      "downloaded_at": "2026-12-05T20:15:10.454015+00:00",
+      "stored_as": "cog/8de9a48d-ed14-4c77-b9e0-f15be28e6cd6__v_ctcd_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "2486b351-5d85-4e1a-8d12-5df082c75104",
+      "title": "Millésime 2025 : Liste des régions au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_region_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:35:35.784000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "d903566d9c0d263389d279baea6761917b7460749a07bec8ba37dd8f2ff7d98a",
+      "bytes": 1245,
+      "downloaded_at": "2026-12-05T20:15:10.998799+00:00",
+      "stored_as": "cog/2486b351-5d85-4e1a-8d12-5df082c75104__v_region_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "54a8263d-6e2d-48d5-b214-aa17cc13f7a0",
+      "title": "Millésime 2025 : Liste des départements au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_departement_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:34:48.323000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "513900ca23edc682ef9b912d7bfc317129eac3a7d71ff19bc22b40ea4838e6eb",
+      "bytes": 6076,
+      "downloaded_at": "2026-12-05T20:15:11.558182+00:00",
+      "stored_as": "cog/54a8263d-6e2d-48d5-b214-aa17cc13f7a0__v_departement_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "e3bd015d-7593-4bc5-a236-8410167e4599",
+      "title": "Millésime 2025 : Liste des arrondissements au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_arrondissement_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:33:55.860000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "1cbd787e52dc8b758167ef1d447615e19d194f10284547fb06b4687dc13a4a80",
+      "bytes": 21989,
+      "downloaded_at": "2026-12-05T20:15:12.093081+00:00",
+      "stored_as": "cog/e3bd015d-7593-4bc5-a236-8410167e4599__v_arrondissement_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "58c109f6-b15c-4d87-bada-6a55ba9ef7d3",
+      "title": "Millésime 2025 : Liste des cantons (et pseudo-cantons) au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_canton_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:32:42.503000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "23631c3a3d694e9bf8d412a139defb04375bcb3bff1c21f9b53d9d923493dd61",
+      "bytes": 188007,
+      "downloaded_at": "2026-12-05T20:15:13.053733+00:00",
+      "stored_as": "cog/58c109f6-b15c-4d87-bada-6a55ba9ef7d3__v_canton_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "cog",
+      "resource_id": "91a95bee-c7c8-45f9-a8aa-f14cc4697545",
+      "title": "Millésime 2025 : Liste des communes, arrondissements municipaux, communes déléguées et communes associées au 01/01/2025",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/v_commune_2025.csv",
+      "format": "csv",
+      "last_modified": "2025-03-04T13:31:22.097000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "3f8d2913fb0bdee1f72f54706854dc0cd626ed4089bd5761ec9292db0cb12e7e",
+      "bytes": 3569959,
+      "downloaded_at": "2026-12-05T20:15:21.148263+00:00",
+      "stored_as": "cog/91a95bee-c7c8-45f9-a8aa-f14cc4697545__v_commune_2025.csv.gz",
+      "licence": "fr-lo"
+    },
+    {
+      "dataset": "population_reference",
+      "resource_id": "ae305c99-d5a1-4854-b3bb-80b5cbe1f8e4",
+      "title": "Populations de référence",
+      "url": "https://api.insee.fr/melodi/file/DS_POPULATIONS_REFERENCE/DS_POPULATIONS_REFERENCE_2023_CSV_FR",
+      "format": "zip",
+      "last_modified": "2026-05-29T00:05:51.464000+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "f862ddd2a9135f80034fb3408ec8939626da044710406cabef887c2393a3984f",
+      "bytes": 985016,
+      "downloaded_at": "2026-12-05T20:15:24.527003+00:00",
+      "stored_as": "population_reference/ae305c99-d5a1-4854-b3bb-80b5cbe1f8e4__DS_POPULATIONS_REFERENCE_2023_CSV_FR.gz",
+      "licence": "lov2"
+    },
+    {
+      "dataset": "population_history",
+      "resource_id": "be303501-5c46-48a1-87b4-3d198423ff49",
+      "title": "POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx",
+      "url": "https://dcat-server.azurewebsites.net/1742fb942d7b4756b9778c3b3cbc992e/HWglEr-z4Bry_rKQOTINX9gAH4Yu0/download/39cd8e16795a45318dac9b9568c1a143/9702acf705ea41da8815d304a885fe60",
+      "format": "xls",
+      "last_modified": "2026-03-16T00:00:00+00:00",
+      "published_checksum": null,
+      "published_checksum_matches": null,
+      "sha256": "03cde246a6cc13aa8862a0d09181224d6e520d173d603537a9303ddf76a6120d",
+      "bytes": 2938093,
+      "downloaded_at": "2026-12-05T20:15:59.292651+00:00",
+      "stored_as": "population_history/be303501-5c46-48a1-87b4-3d198423ff49__9702acf705ea41da8815d304a885fe60.gz",
+      "licence": "lov2"
+    }
+  ],
+  "failures": [],
+  "known_broken": [
+    "accidents/Base de données agrégée des accidents corporels de la circulation sur 6 années de 2006 à 2011: accidents/Base de données agrégée des accidents corporels de la circulation sur 6 années de 2006 à 2011: HTTP Error 404: Not Found",
+    "population_reference/Populations de référence: population_reference/Populations de référence: <urlopen error [Errno -2] Name or service not known>",
+    "population_history/POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx: population_history/POPULATION_MUNICIPALE_COMMUNES_FRANCE.xlsx: HTTP Error 404: Not Found"
+  ]
+}

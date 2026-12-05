@@ -1,0 +1,5 @@
+delta_spark==4.4.1
+importlib_metadata==8.7.1
+py4j==0.10.9.9
+pyspark==4.2.0
+zipp==4.1.2
